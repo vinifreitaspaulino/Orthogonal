@@ -1,0 +1,72 @@
+{
+  "sections": [
+    {
+      "id": "foundations",
+      "badge": "BASES CIENTÍFICAS",
+      "title": "Quatro referenciais consolidados + taxonomias de computação",
+      "paragraphs": [
+        "O Orthogonal combina o modelo vocacional RIASEC/O*NET (Holland) com o Mapa Bidimensional de Prediger (1982) — Pessoas e Coisas e Ideias e Dados — para situar afinidades profissionais sem distorções ipsativas.",
+        "Para os seis eixos bipolares de estilo e âncora de carreira, o instrumento adapta construtos do Big Five (OCEAN — especialmente Abertura, Conscienciosidade e Extroversão) e das Âncoras de Carreira de Edgar Schein (Competência Técnica, Gestão Geral, Autonomia, Segurança/Estabilidade e Criatividade Empreendedora).",
+        "As 25 especialidades são ancoradas nas taxonomias ACM/IEEE CC2020 (domínios CS, SE, IT, IS, CE, DS e CSEC), nos códigos ocupacionais O*NET e nas competências técnicas do framework SFIA 9."
+      ]
+    },
+    {
+      "id": "orthogonality",
+      "badge": "INDEPENDÊNCIA VETORIAL",
+      "title": "Por que os 6 interesses não somam 100%",
+      "paragraphs": [
+        "Testes ipsativos tradicionais forçam uma soma fixa: gostar muito de Interface automaticamente reduz sua pontuação em Sistemas. Na prática, isso penaliza perfis híbridos e cria falsas oposições.",
+        "No Orthogonal, cada interesse (D01–D06) é medido em uma escala unipolar independente de 0 a 100. Já os trade-offs reais de estilo de trabalho e âncora (E01–E06) são modelados explicitamente como eixos bipolares de -100 a +100."
+      ]
+    },
+    {
+      "id": "math",
+      "badge": "FÓRMULAS DE PONTUAÇÃO E MATCHING",
+      "title": "Normalização, cosseno ponderado e proximidade euclidiana",
+      "paragraphs": [
+        "Cada resposta Likert é mapeada em r ∈ {-2, -1, 0, +1, +2}. Itens marcados como invertidos (2 por dimensão) têm o sinal invertido (r' = -r) antes da agregação para mitigar viés de aquiescência.",
+        "Todas as 12 dimensões são normalizadas para [-1, +1] formando o vetor do usuário u ∈ ℝ¹². Cada carreira k possui um vetor prototípico p_k e um vetor de pesos w_k que enfatiza os traços mais críticos para aquela especialidade."
+      ],
+      "formulas": [
+        "Interesses (D01–D06):  S_d = [ Σ w_i · (r'_i + 2) / Σ (4 · w_i) ] × 100   ∈ [0, 100]",
+        "Eixos (E01–E06):       B_e = [ Σ w_i · r'_i       / Σ (2 · w_i) ] × 100   ∈ [-100, +100]",
+        "Normalização ℝ¹²:      u_d = (S_d - 50) / 50  |  u_e = B_e / 100          ∈ [-1, +1]",
+        "Cosseno Ponderado:     sim_cos(u, p_k) = (Σ w_kj·u_j·p_kj) / (√(Σ w_kj·u_j²) · √(Σ w_kj·p_kj²) + ε)",
+        "Distância Euclidiana:  d_euc(u, p_k)   = √[ Σ w_kj·(u_j - p_kj)² / (4 · Σ w_kj) ]",
+        "Afinidade Final:       Match_k = 100 × [ 0.65 · ((sim_cos + 1) / 2) + 0.35 · (1 - d_euc) ]"
+      ]
+    },
+    {
+      "id": "compass",
+      "badge": "PROJEÇÃO 2D",
+      "title": "Como a Bússola Ortogonal é calculada",
+      "paragraphs": [
+        "A Bússola 2D projeta o vetor de 12 dimensões no plano de Prediger (1982) por meio de combinações lineares limitadas ao intervalo [-100, +100]:",
+        "Como se trata de uma redução de 12 para 2 dimensões, duas especialidades visualmente próximas no gráfico podem ter diferenças relevantes nos eixos não dominantes (como Estabilidade e Risco ou Especialista e Generalista)."
+      ],
+      "formulas": [
+        "X (Coisas e Pessoas)  = clamp( 0.35·D06 + 0.15·D02 + 0.20·E04 + 0.20·E05 - 0.30·D04 - 0.20·D01 - 0.15·D05, -1, 1 ) × 100",
+        "Y (Dados e Ideias)    = clamp( -0.35·E01 + 0.30·E03 + 0.25·D02 + 0.15·E06 - 0.30·D03 - 0.20·D05, -1, 1 ) × 100"
+      ]
+    },
+    {
+      "id": "limitations",
+      "badge": "CONTROLE DE VIÉS E LIMITAÇÕES",
+      "title": "O que o Orthogonal NÃO mede",
+      "paragraphs": [
+        "Este é um instrumento exploratório de autoconhecimento e orientação vocacional — não um teste de aptidão técnica, QI, senioridade ou diagnóstico psicológico clínico.",
+        "Vetores de profissões, arquétipos e figuras históricas da computação são modelos heurísticos calibrados para clareza educacional e validados por simulação Monte Carlo para garantir alcançabilidade e ausência de clones colineares.",
+        "Respostas baseadas em 'o que eu já sei fazer hoje' tendem a distorcer o resultado de iniciantes. Por isso reforçamos no modal contextual que você deve responder pelo que desperta curiosidade e energia."
+      ]
+    }
+  ],
+  "references": [
+    "Holland, J. L. (1997). Making Vocational Choices: A Theory of Vocational Personalities and Work Environments.",
+    "Prediger, D. J. (1982). Dimensions underlying Holland's hexagon: Missing link between interests and occupations. Journal of Vocational Behavior.",
+    "Schein, E. H. (1990). Career Anchors: Discovering Your Real Values.",
+    "Goldberg, L. R. (1992). The development of markers for the Big-Five factor structure. Psychological Assessment.",
+    "ACM/IEEE-CS (2020). Computing Curricula 2020 (CC2020): Paradigms for Global Computing Education.",
+    "SFIA Foundation (2024). Skills Framework for the Information Age — Version 9.",
+    "O*NET Resource Center. Occupational Information Network (15-xxxx Technology Occupations)."
+  ]
+}

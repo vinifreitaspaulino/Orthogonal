@@ -1,0 +1,130 @@
+{
+  "system-architect": {
+    "name": "O Arquiteto de Sistemas",
+    "tagline": "Estrutura lógica, abstração sólida e visão de longo prazo.",
+    "description": "Você pensa em contratos, fronteiras e regras internas antes de escrever detalhes de superfície. Sente satisfação especial ao transformar complexidade em sistemas coerentes, sustentáveis e bem estruturados.",
+    "keyTraits": ["Alto interesse em Sistemas & Lógica", "Inclinação à Abstração & Estrutura", "Foco técnico individual ou consultivo"],
+    "signatureStrengths": [
+      "Clareza para modelar fluxos complexos e casos de borda.",
+      "Capacidade de enxergar consequências arquiteturais antes da falha.",
+      "Disciplina em organização, contratos e manutenibilidade."
+    ],
+    "watchOuts": [
+      "Cuidado para não cair em over-engineering antes de validar a necessidade real.",
+      "Reserve tempo para alinhar decisões técnicas em linguagem simples com produto e negócio."
+    ],
+    "relatedCareers": ["backend-engineer", "software-architect", "data-engineer"]
+  },
+  "interface-craftsman": {
+    "name": "O Artesão de Interface",
+    "tagline": "Sensibilidade visual, ergonomia e execução tangível.",
+    "description": "Você se energiza onde a tecnologia encontra o olhar e o toque de quem usa o produto. Clareza, fluidez, feedback visual imediato e acabamento funcional fazem parte da sua assinatura.",
+    "keyTraits": ["Alto interesse em Interface & Produto", "Preferência por resultados concretos", "Equilíbrio entre estética e engenharia"],
+    "signatureStrengths": [
+      "Atenção aguda a fricções de usabilidade e detalhes de interação.",
+      "Ciclo rápido de prototipação e refinamento visual.",
+      "Ponte natural entre design e implementação."
+    ],
+    "watchOuts": [
+      "Evite polir detalhes cosméticos antes que o fluxo principal esteja funcional.",
+      "Cultive noções básicas de performance, acessibilidade e contrato de dados."
+    ],
+    "relatedCareers": ["frontend-engineer", "design-engineer", "product-ux-designer", "mobile-engineer"]
+  },
+  "data-cartographer": {
+    "name": "O Cartógrafo de Dados",
+    "tagline": "Padrões ocultos, evidência quantitativa e modelos confiáveis.",
+    "description": "Você gosta de transformar ruído em sinal: investigar distribuições, formular hipóteses, estruturar bases confiáveis e deixar que a evidência guie decisões ou modelos inteligentes.",
+    "keyTraits": ["Alto interesse em Dados & IA", "Raciocínio analítico e probabilístico", "Conforto com métricas e investigação"],
+    "signatureStrengths": [
+      "Rigor para questionar suposições com base em evidência real.",
+      "Facilidade em encontrar padrões e anomalias em volumes extensos.",
+      "Capacidade de conectar dados brutos a previsões ou decisões úteis."
+    ],
+    "watchOuts": [
+      "Um modelo sofisticado não compensa dados mal estruturados ou perguntas vagas.",
+      "Traduza métricas estatísticas em impacto prático para quem toma decisão."
+    ],
+    "relatedCareers": ["data-scientist", "data-engineer", "ml-ai-engineer", "data-analyst-bi"]
+  },
+  "resilience-guardian": {
+    "name": "O Guardião da Resiliência",
+    "tagline": "Prevenção de falhas, rigor operacional e proteção de sistemas.",
+    "description": "Enquanto muitos pensam apenas no caminho feliz, você antecipa o que pode quebrar, falhar sob carga ou ser explorado. Sua energia sustenta a confiança de sistemas críticos.",
+    "keyTraits": ["Alto interesse em Segurança & Qualidade", "Forte inclinação a Estrutura & Estabilidade", "Olhar investigativo para riscos"],
+    "signatureStrengths": [
+      "Antecipação precisa de brechas, gargalos e regressões.",
+      "Senso de método para criar testes, alertas e controles preventivos.",
+      "Calma e pensamento diagnóstico em incidentes críticos."
+    ],
+    "watchOuts": [
+      "Evite transformar proteção em gargalo burocrático sem priorização de risco.",
+      "Equilibre prevenção rigorosa com velocidade de entrega sustentável."
+    ],
+    "relatedCareers": ["secops-blue-team", "appsec-pentester", "sre", "qa-sdet"]
+  },
+  "infrastructure-smith": {
+    "name": "O Forjador de Infraestrutura",
+    "tagline": "Domínio do que roda por baixo do capô, automação e eficiência.",
+    "description": "Você gosta da engenharia concreta que mantém tudo de pé: servidores, redes, nuvem, sistemas operacionais, hardware e pipelines automatizados. Entender como as peças realmente operam te dá domínio.",
+    "keyTraits": ["Alto interesse em Infra & Baixo Nível", "Orientação prática e técnica", "Preferência por autonomia e profundidade"],
+    "signatureStrengths": [
+      "Capacidade de depurar problemas difíceis entre software, rede e ambiente.",
+      "Instinto forte para automatizar tarefas manuais repetitivas.",
+      "Consciência de custo, latência e uso eficiente de recursos."
+    ],
+    "watchOuts": [
+      "Não perca de vista a experiência de quem usa as plataformas que você constrói.",
+      "Documente arquiteturas e rotinas operacionais para evitar pontos únicos de conhecimento."
+    ],
+    "relatedCareers": ["devops-platform-engineer", "cloud-network-engineer", "embedded-iot-engineer", "sre"]
+  },
+  "product-strategist": {
+    "name": "O Estrategista de Produto",
+    "tagline": "Alinhamento humano, visão de negócio e liderança multiplicadora.",
+    "description": "Você multiplica o valor da tecnologia conectando pessoas, prioridades e mercado. Entender problemas reais e organizar equipes para resolvê-los é onde sua energia brilha mais forte.",
+    "keyTraits": ["Alto interesse em Pessoas & Negócio", "Inclinação colaborativa e de liderança", "Amplitude generalista"],
+    "signatureStrengths": [
+      "Comunicação clara entre times técnicos e áreas de negócio.",
+      "Senso apurado de priorização e impacto real no usuário.",
+      "Capacidade de destravar pessoas e sustentar o ritmo de equipes."
+    ],
+    "watchOuts": [
+      "Preserve espaço para ouvir quem executa na linha de frente antes de fechar prazos.",
+      "Mantenha repertório técnico suficiente para avaliar trade-offs realistas."
+    ],
+    "relatedCareers": ["technical-pm", "engineering-manager", "solutions-architect", "devrel-tech-writer"]
+  },
+  "frontier-researcher": {
+    "name": "O Explorador de Fronteira",
+    "tagline": "Teoria profunda, experimentação aberta e problemas inéditos.",
+    "description": "Você se energiza quando não existe receita pronta. Combinando abstração forte, especialização profunda e exploração iterativa, busca entender fundamentos e abrir caminhos novos.",
+    "keyTraits": ["Alta Abstração & Exploração", "Profundidade especialista", "Foco autônomo em descoberta"],
+    "signatureStrengths": [
+      "Persistência diante de perguntas abertas e incerteza técnica.",
+      "Domínio conceitual acima da média em fundamentos complexos.",
+      "Criatividade rigorosa para testar hipóteses originais."
+    ],
+    "watchOuts": [
+      "Defina marcos intermediários para não ficar preso em exploração infinita.",
+      "Busque parcerias práticas que ajudem a transformar pesquisa em uso real."
+    ],
+    "relatedCareers": ["ai-cs-researcher", "ml-ai-engineer", "game-graphics-dev", "data-scientist"]
+  },
+  "technical-catalyst": {
+    "name": "O Catalisador Técnico",
+    "tagline": "Versatilidade ponta a ponta, ação rápida e apetite empreendedor.",
+    "description": "Você mistura repertório amplo, pragmatismo e coragem para experimentar. Consegue conectar produto, código e mercado para tirar ideias do zero rapidamente e testar valor no mundo real.",
+    "keyTraits": ["Alta Amplitude Generalista", "Inclinação a Risco & Exploração", "Energia em criar do zero"],
+    "signatureStrengths": [
+      "Velocidade excepcional para construir e validar protótipos completos.",
+      "Visão integrada que une engenharia, interface e negócio.",
+      "Resiliência diante de mudanças bruscas de direção."
+    ],
+    "watchOuts": [
+      "Ao ganhar tração, saiba quando trazer especialistas e adicionar estrutura.",
+      "Cuidado para não espalhar energia em projetos demais simultaneamente."
+    ],
+    "relatedCareers": ["indie-tech-founder", "fullstack-product-engineer", "devrel-tech-writer", "design-engineer"]
+  }
+}

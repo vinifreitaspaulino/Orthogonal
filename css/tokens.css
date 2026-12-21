@@ -1,0 +1,83 @@
+:root {
+  /* Palette — Archival Light Editorial (Stripe Press / New Yorker / Monocle) */
+  --bg-canvas: #F7F3EC;        /* Warm cotton ivory paper */
+  --bg-surface: #FFFDF9;       /* Crisp folio white */
+  --bg-elevated: #EFE9DD;      /* Soft linen tint */
+  --bg-hover: #E7DFD1;         /* Aged parchment hover */
+
+  --grid-line: #DDD4C6;        /* Fine warm editorial rule */
+  --grid-line-strong: #C3B7A4; /* Double-rule & border emphasis */
+  --grid-subtle: rgba(27, 59, 95, 0.035);
+
+  --text-primary: #181614;     /* Deep espresso charcoal ink */
+  --text-secondary: #4C463F;   /* Refined literary body slate */
+  --text-muted: #766D62;       /* Caption & folio ink */
+
+  /* Distinguished Editorial Accents */
+  --accent-primary: #1B3B5F;       /* Oxford Navy ink */
+  --accent-primary-hover: #132C47;
+  --accent-primary-dim: rgba(27, 59, 95, 0.08);
+  --accent-primary-border: rgba(27, 59, 95, 0.28);
+
+  --accent-agree: #2A6048;         /* Botanical Sage */
+  --accent-agree-dim: rgba(42, 96, 72, 0.09);
+
+  --accent-disagree: #B54834;      /* Archival Terracotta / Vermilion */
+  --accent-disagree-dim: rgba(181, 72, 52, 0.09);
+
+  --accent-secondary: #9E7022;     /* Burnished Antique Ochre */
+  --accent-secondary-dim: rgba(158, 112, 34, 0.11);
+
+  /* Dimension ink accents (editorial jewel/earth tones) */
+  --dim-d01: #1B3B5F; /* Oxford Navy */
+  --dim-d02: #8C4A3A; /* Terracotta Rose */
+  --dim-d03: #2A6048; /* Botanical Sage */
+  --dim-d04: #3D5A73; /* Slate Cerulean */
+  --dim-d05: #A63A32; /* Carmine */
+  --dim-d06: #9E7022; /* Antique Ochre */
+
+  /* Minimalist Editorial Typography */
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-body: 'Source Serif 4', Georgia, Cambria, 'Times New Roman', serif;
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 36px;
+  --space-7: 52px;
+  --space-8: 72px;
+  --space-9: 96px;
+
+  /* Soft Rounded Editorial Geometry & Elevation */
+  --radius-none: 0px;
+  --radius-xs: 10px;
+  --radius-sm: 16px;
+  --radius-md: 22px;
+  --border-1: 1px solid var(--grid-line);
+  --border-strong: 1px solid var(--grid-line-strong);
+  --shadow-paper: 0 2px 10px -4px rgba(24, 22, 20, 0.06), 0 8px 28px -16px rgba(24, 22, 20, 0.09);
+  --shadow-lift: 0 8px 24px -10px rgba(24, 22, 20, 0.1), 0 20px 44px -22px rgba(24, 22, 20, 0.14);
+
+  /* Layout */
+  --container-max: 1200px;
+  --header-height: 70px;
+
+  /* Layers */
+  --z-base: 1;
+  --z-header: 40;
+  --z-drawer: 60;
+  --z-modal: 80;
+  --z-toast: 100;
+
+  /* Fluid Editorial Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snap: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-fast: 180ms;
+  --dur-med: 340ms;
+  --dur-slow: 620ms;
+}

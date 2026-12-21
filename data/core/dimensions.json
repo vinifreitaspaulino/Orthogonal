@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "1.0.0",
+  "dimensions": [
+    {
+      "id": "D01",
+      "group": "interest",
+      "scale": "unipolar",
+      "onetRefs": ["I", "C"],
+      "cc2020Refs": ["SE", "CS"],
+      "colorToken": "--dim-d01"
+    },
+    {
+      "id": "D02",
+      "group": "interest",
+      "scale": "unipolar",
+      "onetRefs": ["A", "I"],
+      "cc2020Refs": ["SE", "IS"],
+      "colorToken": "--dim-d02"
+    },
+    {
+      "id": "D03",
+      "group": "interest",
+      "scale": "unipolar",
+      "onetRefs": ["I", "C"],
+      "cc2020Refs": ["DS", "CS"],
+      "colorToken": "--dim-d03"
+    },
+    {
+      "id": "D04",
+      "group": "interest",
+      "scale": "unipolar",
+      "onetRefs": ["R", "I"],
+      "cc2020Refs": ["CE", "IT"],
+      "colorToken": "--dim-d04"
+    },
+    {
+      "id": "D05",
+      "group": "interest",
+      "scale": "unipolar",
+      "onetRefs": ["C", "I", "R"],
+      "cc2020Refs": ["CSEC", "IT"],
+      "colorToken": "--dim-d05"
+    },
+    {
+      "id": "D06",
+      "group": "interest",
+      "scale": "unipolar",
+      "onetRefs": ["E", "S"],
+      "cc2020Refs": ["IS", "IT"],
+      "colorToken": "--dim-d06"
+    },
+    {
+      "id": "E01",
+      "group": "style",
+      "scale": "bipolar",
+      "theoreticalRef": "Prediger_Ideas_Things + BigFive_Openness",
+      "leftPoleId": "abstract",
+      "rightPoleId": "concrete"
+    },
+    {
+      "id": "E02",
+      "group": "style",
+      "scale": "bipolar",
+      "theoreticalRef": "Schein_Technical_Functional + General_Management",
+      "leftPoleId": "specialist",
+      "rightPoleId": "generalist"
+    },
+    {
+      "id": "E03",
+      "group": "style",
+      "scale": "bipolar",
+      "theoreticalRef": "BigFive_Conscientiousness_vs_Openness",
+      "leftPoleId": "structured",
+      "rightPoleId": "exploratory"
+    },
+    {
+      "id": "E04",
+      "group": "style",
+      "scale": "bipolar",
+      "theoreticalRef": "BigFive_Extraversion + Schein_Autonomy",
+      "leftPoleId": "autonomous",
+      "rightPoleId": "collaborative"
+    },
+    {
+      "id": "E05",
+      "group": "style",
+      "scale": "bipolar",
+      "theoreticalRef": "Schein_Managerial_Competence",
+      "leftPoleId": "ic",
+      "rightPoleId": "management"
+    },
+    {
+      "id": "E06",
+      "group": "style",
+      "scale": "bipolar",
+      "theoreticalRef": "Schein_Security_Stability_vs_Entrepreneurial_Creativity",
+      "leftPoleId": "stability",
+      "rightPoleId": "risk"
+    }
+  ]
+}

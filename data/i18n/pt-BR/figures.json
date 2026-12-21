@@ -1,0 +1,86 @@
+{
+  "alan-turing": {
+    "name": "Alan Turing",
+    "role": "Matemático e Pioneiro da Ciência da Computação e IA",
+    "summary": "Formalizou o conceito de algoritmo e computação (Máquina de Turing), liderou a quebra de cifras em Bletchley Park e propôs fundamentos filosóficos e matemáticos da inteligência artificial.",
+    "contribution": "Representa o polo extremo de abstração teórica, profundidade analítica, autonomia investigativa e segurança criptográfica.",
+    "relatedCareers": ["ai-cs-researcher", "ml-ai-engineer", "appsec-pentester"]
+  },
+  "grace-hopper": {
+    "name": "Grace Hopper",
+    "role": "Pioneira de Compiladores e Linguagens de Alto Nível",
+    "summary": "Desenvolveu o primeiro compilador e ajudou a popularizar a ideia de linguagens próximas da linguagem humana (como COBOL), além de liderar equipes e educar gerações sobre computação.",
+    "contribution": "Une domínio técnico profundo em sistemas com comunicação excepcional, visão prática e liderança transformadora.",
+    "relatedCareers": ["software-architect", "engineering-manager", "devrel-tech-writer"]
+  },
+  "margaret-hamilton": {
+    "name": "Margaret Hamilton",
+    "role": "Diretora de Engenharia de Software do Programa Apollo",
+    "summary": "Cunhou o termo 'engenharia de software' e liderou o desenvolvimento do software de voo crítico da missão Apollo 11, priorizando detecção e recuperação confiável de falhas em tempo real.",
+    "contribution": "Encarna o auge de rigor estrutural, confiabilidade crítica, estabilidade operacional e liderança técnica.",
+    "relatedCareers": ["sre", "secops-blue-team", "software-architect"]
+  },
+  "edsger-dijkstra": {
+    "name": "Edsger W. Dijkstra",
+    "role": "Cientista da Computação e Teórico de Algoritmos",
+    "summary": "Criou o algoritmo de caminho mínimo, impulsionou a programação estruturada e defendeu a verificação formal como caminho para software correto e simples.",
+    "contribution": "Perfil marcado por altíssima lógica formal, abstração rigorosa, estrutura conceitual e foco autônomo profundo.",
+    "relatedCareers": ["ai-cs-researcher", "backend-engineer", "software-architect"]
+  },
+  "linus-torvalds": {
+    "name": "Linus Torvalds",
+    "role": "Criador do Kernel Linux e do Git",
+    "summary": "Criou duas das infraestruturas mais influentes da computação moderna, mantendo foco implacável em pragmatismo, performance próxima ao hardware e qualidade técnica direta.",
+    "contribution": "Representa altíssimo interesse em sistemas e baixo nível, orientação extremamente prática e autonomia técnica.",
+    "relatedCareers": ["embedded-iot-engineer", "devops-platform-engineer", "backend-engineer"]
+  },
+  "radia-perlman": {
+    "name": "Radia Perlman",
+    "role": "Engenheira de Redes e Segurança Criptográfica",
+    "summary": "Inventou o protocolo Spanning Tree (STP), essencial para o funcionamento escalável de redes Ethernet modernas, e contribuiu fortemente para segurança e roteamento robusto.",
+    "contribution": "Combina fundamentos teóricos claros com engenharia de redes, confiabilidade e resolução elegante de falhas.",
+    "relatedCareers": ["cloud-network-engineer", "sre", "secops-blue-team"]
+  },
+  "john-carmack": {
+    "name": "John Carmack",
+    "role": "Engenheiro de Computação Gráfica e Motores de Jogos",
+    "summary": "Revolucionou os gráficos em tempo real em Doom e Quake com otimizações matemáticas e de baixo nível engenhosas que extraíam desempenho inédito do hardware.",
+    "contribution": "Mistura rara de lógica algorítmica extrema, baixo nível/performance, sensibilidade visual e foco imersivo.",
+    "relatedCareers": ["game-graphics-dev", "embedded-iot-engineer", "backend-engineer"]
+  },
+  "tim-berners-lee": {
+    "name": "Tim Berners-Lee",
+    "role": "Inventor da World Wide Web",
+    "summary": "Conectou conceitos de hipertexto, URLs, HTTP e HTML para criar uma plataforma aberta, simples e universal de compartilhamento de conhecimento.",
+    "contribution": "Exemplifica pensamento generalista e arquitetural, combinando protocolos técnicos com impacto humano global.",
+    "relatedCareers": ["solutions-architect", "software-architect", "fullstack-product-engineer"]
+  },
+  "fei-fei-li": {
+    "name": "Fei-Fei Li",
+    "role": "Pesquisadora de Visão Computacional e IA",
+    "summary": "Idealizou o dataset ImageNet, catalisador da revolução moderna do deep learning, e atua na interseção entre pesquisa de fronteira, educação e IA centrada em pessoas.",
+    "contribution": "Combina excelência em Dados & IA e pesquisa teórica com liderança colaborativa e visão de impacto social.",
+    "relatedCareers": ["data-scientist", "ai-cs-researcher", "ml-ai-engineer"]
+  },
+  "bruce-schneier": {
+    "name": "Bruce Schneier",
+    "role": "Criptógrafo, Especialista em Segurança e Escritor Técnico",
+    "summary": "Referência mundial em criptografia aplicada, análise de ameaças e políticas de segurança, conhecido também por traduzir riscos técnicos complexos em livros e ensaios acessíveis.",
+    "contribution": "Alia altíssimo domínio de Segurança & Qualidade com comunicação estratégica e olhar sistêmico sobre riscos.",
+    "relatedCareers": ["secops-blue-team", "appsec-pentester", "devrel-tech-writer"]
+  },
+  "don-norman": {
+    "name": "Don Norman",
+    "role": "Pioneiro de Design Centrado no Usuário e Usabilidade",
+    "summary": "Popularizou o termo User Experience (UX) e mostrou como interfaces e produtos devem se adaptar aos modelos mentais humanos — nunca o contrário.",
+    "contribution": "Perfil focado em Interface & Produto, empatia com pessoas, comunicação e pensamento sistêmico de experiência.",
+    "relatedCareers": ["product-ux-designer", "technical-pm", "design-engineer"]
+  },
+  "mitchell-hashimoto": {
+    "name": "Mitchell Hashimoto",
+    "role": "Engenheiro de Ferramentas de Infraestrutura e Cofundador",
+    "summary": "Criou ferramentas amplamente usadas por desenvolvedores (Vagrant, Terraform, Ghostty), unindo engenharia de infraestrutura profunda com ótimo senso de produto e empreendedorismo.",
+    "contribution": "Une paixão por baixo nível e infraestrutura com visão prática de produto, amplitude e espírito construtor.",
+    "relatedCareers": ["devops-platform-engineer", "indie-tech-founder", "fullstack-product-engineer"]
+  }
+}

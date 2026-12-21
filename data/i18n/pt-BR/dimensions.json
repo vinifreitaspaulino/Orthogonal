@@ -1,0 +1,98 @@
+{
+  "D01": {
+    "name": "Sistemas & Lógica",
+    "shortName": "Sistemas",
+    "description": "Interesse em regras de negócio, algoritmos, APIs, estruturas de dados e arquitetura lógica de software nos bastidores.",
+    "highCue": "Gosta de modelar fluxos, contratos e lógica robusta",
+    "lowCue": "Prefere atuar fora da implementação lógica de bastidores"
+  },
+  "D02": {
+    "name": "Interface & Produto",
+    "shortName": "Interface",
+    "description": "Interesse em front-end, UX/UI, interação visual, acessibilidade, clareza de fluxos e percepção direta de quem usa o produto.",
+    "highCue": "Valoriza estética funcional, ergonomia e feedback visual imediato",
+    "lowCue": "Prefere trabalhar em camadas invisíveis ao usuário final"
+  },
+  "D03": {
+    "name": "Dados & IA",
+    "shortName": "Dados & IA",
+    "description": "Interesse em estatística, analytics, pipelines de dados, modelagem probabilística, experimentação e aprendizado de máquina.",
+    "highCue": "Gosta de extrair padrões, hipóteses e métricas de dados",
+    "lowCue": "Prefere construir sistemas determinísticos ou fluxos de produto"
+  },
+  "D04": {
+    "name": "Infra & Baixo Nível",
+    "shortName": "Infra",
+    "description": "Interesse em cloud, redes, Linux, hardware, sistemas embarcados, automação de ambientes e performance próxima ao metal.",
+    "highCue": "Gosta de entender como tudo roda por baixo dos panos",
+    "lowCue": "Prefere abstrações de alto nível sem gerenciar ambientes ou hardware"
+  },
+  "D05": {
+    "name": "Segurança & Qualidade",
+    "shortName": "Segurança/QA",
+    "description": "Interesse em cibersegurança, testes automatizados, auditoria, confiabilidade, prevenção de falhas e resiliência operacional.",
+    "highCue": "Tem olhar atento para riscos, brechas e casos extremos",
+    "lowCue": "Prefere focar em entrega de novas funcionalidades e criação"
+  },
+  "D06": {
+    "name": "Pessoas & Negócio",
+    "shortName": "Pessoas/Negócio",
+    "description": "Interesse em produto, liderança técnica, comunicação clara, mentoria, ensino, estratégia e conexão com clientes ou mercado.",
+    "highCue": "Ganha energia alinhando equipes, prioridades e impacto real",
+    "lowCue": "Prefere se concentrar na resolução técnica direta e individual"
+  },
+  "E01": {
+    "name": "Abstração e Prática",
+    "shortName": "Abstração e Prática",
+    "leftPole": "Abstração & Teoria",
+    "rightPole": "Prática & Concreto",
+    "description": "Mede se você se energiza mais com modelos conceituais, teoria e fundamentos ou com construção tangível e resultado imediato.",
+    "leftCue": "Modelos mentais, teoria, fundamentos e pesquisa",
+    "rightCue": "Implementação direta, protótipos palpáveis e resultado visível"
+  },
+  "E02": {
+    "name": "Especialista e Generalista",
+    "shortName": "Especialista e Generalista",
+    "leftPole": "Profundidade Especialista",
+    "rightPole": "Amplitude Generalista",
+    "description": "Mede a preferência entre dominar profundamente um domínio específico ou transitar por múltiplas camadas e papéis com versatilidade.",
+    "leftCue": "Referência profunda em uma área ou stack específica",
+    "rightCue": "Visão ponta a ponta conectando várias disciplinas"
+  },
+  "E03": {
+    "name": "Estrutura e Exploração",
+    "shortName": "Estrutura e Exploração",
+    "leftPole": "Estrutura & Processo",
+    "rightPole": "Exploração & Iteração",
+    "description": "Mede o conforto entre ambientes com processos, padrões e previsibilidade versus experimentação rápida, descoberta e ambiguidade.",
+    "leftCue": "Checklists, especificações claras, padronização e rigor",
+    "rightCue": "Iteração rápida, hipóteses abertas e caminhos inéditos"
+  },
+  "E04": {
+    "name": "Autonomia e Colaboração",
+    "shortName": "Autonomia e Colaboração",
+    "leftPole": "Foco Autônomo",
+    "rightPole": "Colaboração Síncrona",
+    "description": "Mede o ritmo de trabalho preferido entre blocos longos de foco individual/assíncrono e trocas frequentes em equipe em tempo real.",
+    "leftCue": "Imersão silenciosa, comunicação assíncrona e autonomia",
+    "rightCue": "Pareamento, reuniões de alinhamento e co-criação ao vivo"
+  },
+  "E05": {
+    "name": "IC e Gestão",
+    "shortName": "IC e Gestão",
+    "leftPole": "Trilha Técnica (IC)",
+    "rightPole": "Liderança & Gestão",
+    "description": "Mede a âncora de crescimento entre gerar impacto direto como contribuidor individual ou multiplicar impacto gerindo pessoas e estratégia.",
+    "leftCue": "Hands-on técnico contínuo e decisões de arquitetura/execução",
+    "rightCue": "Desenvolvimento de pessoas, processos e direção organizacional"
+  },
+  "E06": {
+    "name": "Estabilidade e Risco",
+    "shortName": "Estabilidade e Risco",
+    "leftPole": "Estabilidade & Escala",
+    "rightPole": "Risco & Empreendedorismo",
+    "description": "Mede o apetite entre operar em ambientes consolidados com alta previsibilidade e construir projetos novos com incerteza e autonomia.",
+    "leftCue": "Sistemas maduros, previsibilidade e impacto em larga escala",
+    "rightCue": "Começar do zero, startups, produtos próprios e alto risco/retorno"
+  }
+}

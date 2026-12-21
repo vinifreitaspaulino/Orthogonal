@@ -1,0 +1,613 @@
+{
+  "Q01": {
+    "statement": "Gosto de pensar nas regras e fluxos internos que fazem um sistema funcionar corretamente por trás das telas.",
+    "help": {
+      "agree": "Você sente energia estruturando lógica, condições, cálculos e organização de dados nos bastidores.",
+      "exampleAgree": "Num app de entregas, você se imagina desenhando o cálculo de frete, reserva de estoque e mudança de status do pedido no servidor.",
+      "disagree": "Você prefere direcionar sua energia para partes visuais, estratégia, pessoas ou outros aspectos fora da lógica interna.",
+      "exampleDisagree": "No mesmo app de entregas, você preferiria planejar a experiência de quem acompanha o pedido na tela ou conversar com restaurantes parceiros.",
+      "remember": "Responda pelo que desperta sua curiosidade e energia, não pelo que você já sabe programar hoje."
+    }
+  },
+  "Q02": {
+    "statement": "Achar um jeito elegante de organizar uma regra complexa em etapas lógicas me dá satisfação.",
+    "help": {
+      "agree": "Transformar um problema cheio de exceções em um algoritmo claro e previsível parece um bom desafio.",
+      "exampleAgree": "Ao montar um sistema de agendamento médico, você gosta de pensar nos conflitos de horário, fuso, cancelamento e fila de espera.",
+      "disagree": "Você tende a achar cansativo mapear muitas regras e casos de borda em sequência lógica.",
+      "exampleDisagree": "No mesmo sistema de agendamento, você preferiria simplificar a tela de marcação ou alinhar o processo com a recepção da clínica.",
+      "remember": "Pense em como você gosta de resolver problemas no dia a dia — mesmo fora da programação."
+    }
+  },
+  "Q03": {
+    "statement": "Prefiro atuar longe da lógica interna e das integrações entre sistemas.",
+    "help": {
+      "agree": "Você se sente mais realizado quando não precisa passar o dia escrevendo ou revisando regras técnicas de bastidores.",
+      "exampleAgree": "Em uma plataforma de cursos online, você prefere cuidar da apresentação do conteúdo, das métricas de engajamento ou da experiência visual.",
+      "disagree": "Você gosta de participar da construção da lógica e das integrações que conectam as peças do sistema.",
+      "exampleDisagree": "Na mesma plataforma de cursos, você gosta de definir como o sistema valida matrículas, libera módulos e registra certificados.",
+      "remember": "Não há resposta certa: equipes de tecnologia precisam tanto de quem constrói os bastidores quanto de quem foca em outras camadas."
+    }
+  },
+  "Q04": {
+    "statement": "Me interessa projetar contratos claros de comunicação entre diferentes serviços e bancos de dados.",
+    "help": {
+      "agree": "Você gosta de definir exatamente que informação entra, sai e é armazenada quando duas partes de um sistema conversam.",
+      "exampleAgree": "Em uma loja virtual, você gosta de desenhar como o módulo de pagamentos avisa o módulo de notas fiscais sem perder ou duplicar pedidos.",
+      "disagree": "Definir formatos de dados e integrações entre serviços internos não é o tipo de problema que mais te atrai.",
+      "exampleDisagree": "Na mesma loja virtual, você preferiria melhorar o visual da página de checkout ou investigar por que clientes abandonam o carrinho.",
+      "remember": "Você não precisa conhecer APIs REST ou bancos de dados para responder — imagine se o tipo de raciocínio te agrada."
+    }
+  },
+  "Q05": {
+    "statement": "Modelar estruturas de dados e regras de negócio me parece monótono comparado a criar experiências visíveis.",
+    "help": {
+      "agree": "Você perde o interesse rapidamente quando o trabalho não tem retorno visual, humano ou estratégico imediato.",
+      "exampleAgree": "Num aplicativo bancário, você acha sem graça estruturar o extrato e as regras de transferência por trás dos panos.",
+      "disagree": "Mesmo sem aparecer na tela, construir uma estrutura lógica bem feita traz forte sensação de realização para você.",
+      "exampleDisagree": "No mesmo aplicativo bancário, você sente orgulho em garantir que cada centavo seja registrado e conciliado com precisão.",
+      "remember": "Considere seu entusiasmo genuíno, independentemente de experiência prévia na área."
+    }
+  },
+
+  "Q06": {
+    "statement": "Fico animado em melhorar o visual, a fluidez e a facilidade de uso de um aplicativo ou site.",
+    "help": {
+      "agree": "Você repara em detalhes de layout, legibilidade, microinterações e se uma tela é intuitiva para quem usa.",
+      "exampleAgree": "Ao abrir um app de finanças, você logo imagina como deixar os botões, gráficos e navegação mais claros e agradáveis.",
+      "disagree": "A aparência e a interação direta da interface não são o que mais chama sua atenção em um produto digital.",
+      "exampleDisagree": "No mesmo app de finanças, você se interessa mais por como os dados são calculados, armazenados ou protegidos no servidor.",
+      "remember": "Gostar de interface não exige saber desenhar no papel — envolve sensibilidade para a experiência de uso."
+    }
+  },
+  "Q07": {
+    "statement": "Gosto de ver imediatamente na tela o resultado concreto do que estou construindo.",
+    "help": {
+      "agree": "Um ciclo visual rápido — ajustar algo e enxergar a mudança na hora — mantém seu foco e motivação em alta.",
+      "exampleAgree": "Ao criar uma página de evento, você gosta de testar cores, tipografia e responsividade vendo o resultado ao vivo no navegador.",
+      "disagree": "Você trabalha bem em problemas invisíveis, onde o resultado só aparece em logs, métricas ou testes.",
+      "exampleDisagree": "Na mesma página de evento, você se sente bem trabalhando no servidor que processa milhares de inscrições mesmo sem mudar o visual.",
+      "remember": "Avalie o tipo de retorno que mais te dá energia durante o trabalho."
+    }
+  },
+  "Q08": {
+    "statement": "Ajustar espaçamentos, cores e comportamentos de botões costuma me cansar rapidamente.",
+    "help": {
+      "agree": "Você prefere delegar o refinamento visual e interativo para focar em engenharia de fundo, dados ou estratégia.",
+      "exampleAgree": "Em um painel administrativo, você quer apenas que a tabela funcione e que outra pessoa cuide do alinhamento e do estilo visual.",
+      "disagree": "Você se importa genuinamente com o acabamento visual e acha prazeroso polir os detalhes de uso.",
+      "exampleDisagree": "No mesmo painel administrativo, você gosta de alinhar espaçamentos, estados de foco e animações sutis até ficar confortável de usar.",
+      "remember": "Esta dimensão é independente de Sistemas & Lógica: você pode gostar das duas ou de apenas uma."
+    }
+  },
+  "Q09": {
+    "statement": "Tenho curiosidade em observar como pessoas reais interagem com uma tela para descobrir onde elas travam.",
+    "help": {
+      "agree": "Entender a perspectiva do usuário final — confusões, atalhos e expectativas — te ajuda a melhorar produtos.",
+      "exampleAgree": "Ao testar um sistema de matrícula, você quer ver onde alguém hesita e reorganizar o fluxo para ficar óbvio sem manual.",
+      "disagree": "Você prefere focar em restrições técnicas ou analíticas sem conduzir testes de usabilidade e fluxos de tela.",
+      "exampleDisagree": "No mesmo sistema de matrícula, você preferiria otimizar o tempo de resposta do banco de dados em dias de pico.",
+      "remember": "Pense no quanto esse olhar centrado no usuário te parece interessante no dia a dia."
+    }
+  },
+  "Q10": {
+    "statement": "Prefiro trabalhar em camadas completamente invisíveis para o usuário final.",
+    "help": {
+      "agree": "Você se sente mais confortável atuando em servidores, infraestrutura, algoritmos ou pipelines que o usuário nunca vê.",
+      "exampleAgree": "Em um serviço de streaming, você prefere cuidar da distribuição de vídeo e armazenamento do que da tela inicial do app.",
+      "disagree": "Você gosta de ficar perto da superfície onde o produto toca diretamente quem vai utilizá-lo.",
+      "exampleDisagree": "No mesmo serviço de streaming, você gosta de trabalhar na experiência de busca, player e navegação pelo controle ou celular.",
+      "remember": "Não confunda preferência com habilidade atual — avalie onde sua atenção naturalmente vai."
+    }
+  },
+
+  "Q11": {
+    "statement": "Me atrai investigar grandes volumes de dados em busca de padrões, causas e previsões úteis.",
+    "help": {
+      "agree": "Você gosta de fazer perguntas quantitativas, testar hipóteses e transformar números brutos em conclusões claras.",
+      "exampleAgree": "Em um aplicativo de mobilidade, você fica curioso para prever em quais horários e bairros a demanda vai subir usando dados históricos.",
+      "disagree": "Analisar tabelas, estatísticas e padrões numéricos não é o que mais te motiva.",
+      "exampleDisagree": "No mesmo app de mobilidade, você preferiria desenvolver as telas de corrida ou cuidar da estabilidade dos servidores.",
+      "remember": "Não precisa gostar de decorar fórmulas — o foco é o interesse em investigar e modelar dados."
+    }
+  },
+  "Q12": {
+    "statement": "Gosto da ideia de treinar modelos que aprendem com exemplos em vez de seguir apenas regras fixas.",
+    "help": {
+      "agree": "Sistemas probabilísticos, inteligência artificial e experimentação com métricas de erro despertam sua curiosidade.",
+      "exampleAgree": "Para classificar mensagens de suporte, você acha fascinante usar um modelo que aprende a identificar urgência a partir de atendimentos anteriores.",
+      "disagree": "Você prefere sistemas previsíveis e determinísticos em que cada regra é escrita e controlada explicitamente.",
+      "exampleDisagree": "No mesmo suporte, você preferiria criar regras claras de roteamento, formulários bem feitos ou melhorar o atendimento humano.",
+      "remember": "Responda pensando no tipo de raciocínio que você gostaria de explorar com frequência."
+    }
+  },
+  "Q13": {
+    "statement": "Trabalhar com estatística, métricas ou gráficos de tendência raramente me desperta interesse.",
+    "help": {
+      "agree": "Você prefere atividades centradas em construção direta de código, design, infraestrutura ou gestão sem imersão analítica.",
+      "exampleAgree": "Em uma rede social, você não tem muito interesse em medir retenção, testar correlações ou ajustar algoritmos de recomendação.",
+      "disagree": "Métricas, experimentos e interpretação de dados são fontes constantes de curiosidade para você.",
+      "exampleDisagree": "Na mesma rede social, você adora descobrir quais padrões de uso indicam que um novo recurso realmente funcionou.",
+      "remember": "Lembre-se de que respostas neutras são válidas se você gosta de dados apenas ocasionalmente."
+    }
+  },
+  "Q14": {
+    "statement": "Acho recompensador limpar, estruturar e organizar fontes bagunçadas de dados para que fiquem confiáveis.",
+    "help": {
+      "agree": "Você sente prazer em transformar planilhas, logs e bancos inconsistentes em uma base íntegra e pronta para análise.",
+      "exampleAgree": "Em uma rede de farmácias, você gosta de imaginar um fluxo que padroniza vendas de 200 lojas em um repositório único e confiável.",
+      "disagree": "A rotina de organizar, validar e cruzar bases de dados extensas não te atrai muito.",
+      "exampleDisagree": "Na mesma rede de farmácias, você preferiria criar o aplicativo de clientes ou negociar melhorias operacionais com os gerentes.",
+      "remember": "Esse trabalho é a espinha dorsal de Engenharia de Dados, BI e IA aplicada."
+    }
+  },
+  "Q15": {
+    "statement": "Prefiro resolver problemas com respostas exatas do que lidar com probabilidades e margem de erro.",
+    "help": {
+      "agree": "Você prefere situações em que algo claramente funciona ou falha, em vez de estimar porcentagens de confiança.",
+      "exampleAgree": "Ao detectar uma transação suspeita, você prefere regras booleanas rígidas que sejam 100% previsíveis e auditáveis.",
+      "disagree": "Você se sente à vontade lidando com incerteza estatística, hipóteses e modelos que melhoram com o tempo.",
+      "exampleDisagree": "No mesmo caso de fraude, você se interessa em estimar o risco percentual combinando sinais e ajustando o modelo continuamente.",
+      "remember": "Pense no estilo de problema que parece mais instigante para você."
+    }
+  },
+
+  "Q16": {
+    "statement": "Tenho curiosidade em entender como servidores, redes, nuvem e hardware funcionam por baixo dos panos.",
+    "help": {
+      "agree": "Você gosta de abrir a 'caixa-preta' para ver onde o sistema roda, como os pacotes trafegam e como os recursos são usados.",
+      "exampleAgree": "Quando um site cai em um grande lançamento, você quer investigar CPU, memória, rede e como distribuir a carga entre máquinas.",
+      "disagree": "Você prefere que a infraestrutura já esteja pronta e invisível para focar no software, nos dados ou no produto.",
+      "exampleDisagree": "No mesmo lançamento, você prefere cuidar das funcionalidades do site ou acompanhar os resultados de negócio e experiência de compra.",
+      "remember": "Mesmo sem nunca ter usado Linux ou nuvem, avalie sua curiosidade sobre o que sustenta a tecnologia."
+    }
+  },
+  "Q17": {
+    "statement": "Automatizar rotinas de instalação, publicação e monitoramento de sistemas me parece muito útil e instigante.",
+    "help": {
+      "agree": "Você gosta de criar esteiras e ferramentas internas que eliminam trabalho manual repetitivo e reduzem erros de publicação.",
+      "exampleAgree": "Em uma equipe de desenvolvimento, você adoraria fazer com que cada atualização de código seja testada e publicada sozinha com segurança.",
+      "disagree": "Cuidar da logística de publicação e operação de ambientes não é o foco que você buscaria.",
+      "exampleDisagree": "Na mesma equipe, você preferiria construir novas funcionalidades para o usuário ou planejar os próximos passos do produto.",
+      "remember": "Responda pelo entusiasmo em tornar o motor técnico mais rápido e confiável."
+    }
+  },
+  "Q18": {
+    "statement": "Prefiro deixar toda a configuração de servidores, redes e dispositivos por conta de outras pessoas.",
+    "help": {
+      "agree": "Você rende melhor usando plataformas prontas sem precisar gerenciar máquinas, conectividade ou baixo nível.",
+      "exampleAgree": "Para colocar um projeto no ar, você prefere apertar um botão em uma plataforma gerenciada e seguir cuidando da lógica ou do design.",
+      "disagree": "Você gosta de colocar a mão na infraestrutura e ajustar como o ambiente realmente opera.",
+      "exampleDisagree": "No mesmo projeto, você acha interessante configurar o servidor, entender o tráfego de rede e otimizar custos de execução.",
+      "remember": "Não há julgamento: abstração e infraestrutura são papéis complementares."
+    }
+  },
+  "Q19": {
+    "statement": "Otimizar velocidade, consumo de memória ou eficiência energética próximo ao hardware chama minha atenção.",
+    "help": {
+      "agree": "Problemas de desempenho real, latência baixa, sistemas operacionais ou dispositivos físicos (IoT/embarcados) te animam.",
+      "exampleAgree": "Em um dispositivo vestível (smartwatch), você acha incrível fazer o código rodar liso consumindo o mínimo de bateria possível.",
+      "disagree": "Trabalhar em restrições de baixo nível e recursos limitados não é sua principal fonte de interesse.",
+      "exampleDisagree": "No mesmo smartwatch, você preferiria projetar os gráficos e alertas que o usuário vê na tela ou analisar os dados de saúde.",
+      "remember": "Pense se esse nível de precisão técnica te desperta curiosidade."
+    }
+  },
+  "Q20": {
+    "statement": "Sinto pouco interesse em lidar com terminais, sistemas operacionais ou componentes físicos.",
+    "help": {
+      "agree": "Você prefere ambientes visuais, estratégicos ou de alto nível distantes da camada operacional e de hardware.",
+      "exampleAgree": "Diante de um problema técnico, você prefere resolvê-lo via código de aplicação, interface ou ferramenta gerenciada sem mexer no sistema.",
+      "disagree": "Você gosta de explorar o ambiente por baixo do capô — inclusive terminal, redes ou eletrônica.",
+      "exampleDisagree": "No mesmo cenário, você sente curiosidade em inspecionar processos, arquivos de configuração ou sensores diretamente.",
+      "remember": "Considere o seu gosto natural, não o quanto você já domina o terminal hoje."
+    }
+  },
+
+  "Q21": {
+    "statement": "Costumo pensar primeiro em o que pode dar errado, quebrar ou ser explorado em um sistema.",
+    "help": {
+      "agree": "Você tem um instinto protetor e investigativo: busca brechas, falhas silenciosas e riscos antes que cheguem ao usuário.",
+      "exampleAgree": "Ao usar um novo app de ingressos, você imediatamente se pergunta se alguém poderia burlar a fila, vazar dados ou derrubar o sistema no pico.",
+      "disagree": "Seu foco inicial costuma estar em criar, experimentar ou entregar valor antes de mapear todos os riscos.",
+      "exampleDisagree": "No mesmo app de ingressos, você pensa primeiro em como tornar a compra rápida, bonita e fácil de divulgar.",
+      "remember": "Esse olhar crítico é central tanto em cibersegurança quanto em QA e confiabilidade (SRE)."
+    }
+  },
+  "Q22": {
+    "statement": "Achar e provar uma falha difícil — seja um erro de qualidade ou uma brecha de segurança — me dá adrenalina.",
+    "help": {
+      "agree": "Você gosta do trabalho de detetive técnico: reproduzir cenários raros, testar limites e garantir que o sistema aguente pressão.",
+      "exampleAgree": "Em uma plataforma de pagamentos, você sente satisfação em descobrir que um clique duplo em internet lenta geraria cobrança duplicada.",
+      "disagree": "Testar casos extremos e procurar falhas por longos períodos costuma te parecer desgastante.",
+      "exampleDisagree": "Na mesma plataforma, você preferiria desenvolver novos recursos de parcelamento ou planejar a interface com clientes.",
+      "remember": "Avalie o prazer em investigar e blindar sistemas, mesmo sem saber ferramentas de segurança."
+    }
+  },
+  "Q23": {
+    "statement": "Prefiro focar em construir novidades do que em revisar, auditar ou testar o que já existe.",
+    "help": {
+      "agree": "Sua energia cresce mais ao tirar algo novo do papel do que ao validar estabilidade, segurança e conformidade.",
+      "exampleAgree": "Em um lançamento de produto, você quer estar criando a próxima funcionalidade em vez de rodar baterias de testes e auditorias.",
+      "disagree": "Você encontra propósito e satisfação em garantir que tudo funcione de forma segura, previsível e sem surpresas.",
+      "exampleDisagree": "No mesmo lançamento, você gosta de revisar riscos, validar cenários críticos e ter certeza de que nada vai quebrar em produção.",
+      "remember": "Pense onde você sentiria mais orgulho no final de uma entrega."
+    }
+  },
+  "Q24": {
+    "statement": "Gosto da ideia de criar verificações automáticas para impedir que erros antigos voltem a acontecer.",
+    "help": {
+      "agree": "Construir redes de segurança — testes, alertas e controles preventivos — parece um ótimo investimento de tempo.",
+      "exampleAgree": "Depois de um problema no cálculo de impostos, você quer criar um teste automático para garantir que o erro nunca mais passe despercebido.",
+      "disagree": "Você prefere atuar em frentes mais abertas sem manter suítes rigorosas de verificação e conformidade.",
+      "exampleDisagree": "No mesmo episódio, você preferiria corrigir o ponto imediato e voltar a focar no avanço do produto ou na conversa com clientes.",
+      "remember": "Responda pensando no que você gosta de priorizar."
+    }
+  },
+  "Q25": {
+    "statement": "Protocolos de segurança, auditoria e prevenção de riscos costumam me parecer burocráticos demais.",
+    "help": {
+      "agree": "Você tende a achar controles rígidos lentos e prefere ambientes leves que priorizem velocidade de criação.",
+      "exampleAgree": "Em uma startup pequena, você prefere lançar o protótipo logo em vez de parar para revisar permissões, logs e políticas de acesso.",
+      "disagree": "Você enxerga segurança e qualidade como parte essencial da engenharia, não como obstáculo.",
+      "exampleDisagree": "Na mesma startup, você gosta de garantir boas práticas de proteção e confiabilidade desde o começo para evitar dores futuras.",
+      "remember": "Não há problema em valorizar agilidade acima de controle — isso ajuda a posicionar seu perfil."
+    }
+  },
+
+  "Q26": {
+    "statement": "Ganho energia conversando com pessoas para entender problemas reais e alinhar o que deve ser construído.",
+    "help": {
+      "agree": "Traduzir necessidades de usuários, clientes ou outras áreas em prioridades claras te dá sensação direta de impacto.",
+      "exampleAgree": "Em um sistema para escolas, você adora ouvir professores e diretores para decidir qual melhoria vai realmente facilitar a rotina deles.",
+      "disagree": "Você prefere receber problemas já delimitados e focar na execução técnica sem muitas reuniões de alinhamento.",
+      "exampleDisagree": "No mesmo sistema escolar, você preferiria receber os requisitos claros e mergulhar na implementação da solução.",
+      "remember": "Interesse em Pessoas & Negócio também é forte em Product Managers, Solutions Architects, DevRel e EMs."
+    }
+  },
+  "Q27": {
+    "statement": "Gosto de explicar conceitos técnicos de forma simples para quem não é da área ou para quem está aprendendo.",
+    "help": {
+      "agree": "Comunicar, escrever documentação clara, ensinar ou apresentar soluções faz parte do trabalho que te realiza.",
+      "exampleAgree": "Quando surge uma nova ferramenta na equipe, você gosta de preparar um guia claro ou uma apresentação rápida para todo mundo entender.",
+      "disagree": "Você prefere focar em resolver o problema diretamente em vez de preparar apresentações, guias ou treinamentos.",
+      "exampleDisagree": "No mesmo caso, você prefere deixar a ferramenta funcionando bem e deixar a parte de comunicação para outra pessoa.",
+      "remember": "Pense no prazer de comunicar ideias, não apenas em falar em público."
+    }
+  },
+  "Q28": {
+    "statement": "Prefiro evitar discussões sobre estratégia comercial, orçamento ou negociação de prioridades.",
+    "help": {
+      "agree": "Você se sente melhor atuando na dimensão técnica ou criativa sem se envolver com metas de negócio e negociação.",
+      "exampleAgree": "Em um aplicativo por assinatura, você prefere focar no produto técnico e deixar preços, vendas e parcerias para outras áreas.",
+      "disagree": "Você gosta de conectar decisões técnicas a resultados de negócio, retorno financeiro e estratégia.",
+      "exampleDisagree": "No mesmo aplicativo, você se interessa em entender quanto cada recurso custa, retém clientes ou gera receita.",
+      "remember": "Esta escala é independente das áreas técnicas: muitas pessoas têm alto interesse técnico e de negócio juntos."
+    }
+  },
+  "Q29": {
+    "statement": "Ajudar colegas a destravar obstáculos e evoluir na carreira me traz tanta satisfação quanto entregar código.",
+    "help": {
+      "agree": "Multiplicar o resultado de um grupo — dando feedback, organizando fluxos e apoiando o crescimento de pessoas — te motiva.",
+      "exampleAgree": "Em um projeto em equipe, você fica muito feliz quando uma orientação sua permite que outra pessoa resolva um desafio sozinha.",
+      "disagree": "Você se realiza muito mais resolvendo diretamente os desafios técnicos difíceis com suas próprias mãos.",
+      "exampleDisagree": "No mesmo projeto, você prefere ficar com a tarefa técnica mais complexa e ver sua solução funcionando diretamente.",
+      "remember": "Avalie o tipo de impacto que mais te dá orgulho no longo prazo."
+    }
+  },
+  "Q30": {
+    "statement": "Prefiro que meu trabalho seja avaliado apenas pela entrega técnica, não por alinhar equipes ou clientes.",
+    "help": {
+      "agree": "Você prefere métricas objetivas do que construiu em vez de responder pela coordenação e satisfação de stakeholders.",
+      "exampleAgree": "Ao encerrar um trimestre, você prefere ser reconhecido pelo sistema estável que entregou do que pelas negociações que conduziu.",
+      "disagree": "Você gosta de assumir parte da responsabilidade por alinhar pessoas, expectativas e visão de produto.",
+      "exampleDisagree": "No mesmo trimestre, você se sente orgulhoso em ter alinhado várias áreas para entregar o projeto certo no momento certo.",
+      "remember": "Responda honestamente — trilhas de especialista técnico e liderança são igualmente valorizadas."
+    }
+  },
+
+  "Q31": {
+    "statement": "Prefiro lidar com coisas tangíveis e ver um produto funcionando de forma prática do que debater teorias abstratas.",
+    "help": {
+      "agree": "Você se energiza mais com aplicações diretas, protótipos reais e resultados concretos no mundo físico ou digital.",
+      "exampleAgree": "Ao estudar como bancos de dados funcionam, você prefere subir um banco e testar consultas reais em um projeto do que ler a teoria formal.",
+      "disagree": "Você sente prazer em explorar fundamentos teóricos, modelos conceituais e abstrações antes de colocar a mão na massa.",
+      "exampleDisagree": "No mesmo tema, você gosta de entender a teoria matemática e os algoritmos internos por trás do funcionamento antes de usar a ferramenta.",
+      "remember": "Nenhum polo é melhor: a computação precisa tanto de teóricos/arquitetos quanto de construtores pragmáticos."
+    }
+  },
+  "Q32": {
+    "statement": "Sinto mais progresso quando entrego algo visível e usável logo, mesmo que não seja conceitualmente perfeito.",
+    "help": {
+      "agree": "Valorizar o impacto prático imediato te faz preferir soluções diretas em vez de modelagens longas e abstratas.",
+      "exampleAgree": "Em uma ferramenta interna, você prefere entregar um protótipo simples que a equipe já usa nesta semana e melhorar depois.",
+      "disagree": "Você prefere investir tempo construindo um modelo conceitual sólido antes de partir para a implementação prática.",
+      "exampleDisagree": "Na mesma ferramenta, você prefere desenhar bem os conceitos, limites e abstrações para evitar remendos futuros.",
+      "remember": "Este é um eixo bipolar: Abstração & Teoria e Prática & Concreto."
+    }
+  },
+  "Q33": {
+    "statement": "Gosto de investigar os fundamentos teóricos por trás de uma tecnologia, mesmo sem aplicação imediata.",
+    "help": {
+      "agree": "Ideias conceituais, leitura de artigos, provas lógicas e visão arquitetural de alto nível te fascinam.",
+      "exampleAgree": "Você lê sobre um novo algoritmo ou modelo de IA por puro prazer de entender como ele funciona por dentro, mesmo sem projeto agendado.",
+      "disagree": "Você prefere aprender uma tecnologia exatamente quando precisa usá-la em um problema concreto.",
+      "exampleDisagree": "Diante do mesmo algoritmo ou modelo, você prefere testar um exemplo pronto e só aprofundar se ele resolver seu problema atual.",
+      "remember": "Responda pelo seu instinto natural de aprendizado e trabalho."
+    }
+  },
+  "Q34": {
+    "statement": "Aprender uma ferramenta nova testando exemplos reais me empolga mais do que estudar suas bases conceituais.",
+    "help": {
+      "agree": "Seu estilo natural é mão na massa: experimentar, quebrar, consertar e aprender com a prática concreta.",
+      "exampleAgree": "Para entender uma nova linguagem ou biblioteca, você já começa criando um pequeno projeto funcional e consulta a documentação no caminho.",
+      "disagree": "Você prefere primeiro ler o panorama conceitual e entender os princípios antes de começar a testar.",
+      "exampleDisagree": "Para a mesma linguagem, você gosta de entender a filosofia, o modelo de memória e os fundamentos antes de escrever o primeiro projeto.",
+      "remember": "Pense em como você costuma absorver melhor assuntos técnicos."
+    }
+  },
+  "Q35": {
+    "statement": "Projetar modelos mentais, arquiteturas e princípios gerais me dá mais prazer do que executar os detalhes finais.",
+    "help": {
+      "agree": "Você se energiza pensando no 'desenho maior', nas abstrações e nos fundamentos conceituais.",
+      "exampleAgree": "Em um sistema complexo, você gosta mais de conceber como os módulos se relacionam do que de implementar cada tela ou integração.",
+      "disagree": "Você prefere transformar planos em código real, acabamento e comportamento palpável.",
+      "exampleDisagree": "No mesmo sistema, você sente mais satisfação fazendo cada parte realmente rodar e resolvendo os detalhes concretos de execução.",
+      "remember": "Pense em que etapa do trabalho o tempo passa mais rápido para você."
+    }
+  },
+
+  "Q36": {
+    "statement": "Prefiro transitar por várias áreas e tecnologias diferentes em vez de ficar focado em um único nicho.",
+    "help": {
+      "agree": "Amplitude e versatilidade te estimulam — conectar várias camadas de um problema parece mais interessante.",
+      "exampleAgree": "Em um projeto web, você gosta de encostar um pouco na tela, um pouco no servidor, no banco e até na conversa com usuários.",
+      "disagree": "Você prefere ir cada vez mais fundo em uma especialidade até dominá-la em nível de referência.",
+      "exampleDisagree": "No mesmo projeto web, você prefere escolher uma única camada — como banco de dados ou performance visual — e dominá-la nos detalhes.",
+      "remember": "Este eixo separa Profundidade Especialista e Amplitude Generalista."
+    }
+  },
+  "Q37": {
+    "statement": "Conectar diferentes camadas de um projeto ponta a ponta me dá mais energia do que otimizar um único detalhe.",
+    "help": {
+      "agree": "Você gosta da visão panorâmica e de fazer as peças conversarem entre si, mesmo sem ser o maior especialista em cada uma.",
+      "exampleAgree": "Ao lançar um recurso novo, você gosta de acompanhar desde o protótipo até o servidor e a métrica final de uso.",
+      "disagree": "Você prefere resolver com profundidade cirúrgica os desafios técnicos específicos de um domínio delimitado.",
+      "exampleDisagree": "No mesmo lançamento, você prefere focar exclusivamente em tornar uma peça crítica impecável e ultrarrápida.",
+      "remember": "Tanto especialistas profundos quanto generalistas em T são essenciais em tecnologia."
+    }
+  },
+  "Q38": {
+    "statement": "Me realiza mais me tornar referência profunda em uma única disciplina do que saber um pouco de tudo.",
+    "help": {
+      "agree": "Você valoriza maestria técnica vertical e gosta de dedicar anos refinando um domínio específico.",
+      "exampleAgree": "Você imagina sua carreira sendo lembrado como especialista referência em segurança, IA, redes ou gráficos 3D.",
+      "disagree": "Você se sente preso quando fica muito tempo em uma só caixinha e gosta de expandir repertório lateralmente.",
+      "exampleDisagree": "Você imagina sua carreira combinando engenharia, produto, dados e negócios para resolver problemas inteiros.",
+      "remember": "Considere o tipo de trajetória que você gostaria de construir nos próximos 5 a 10 anos."
+    }
+  },
+  "Q39": {
+    "statement": "Trocar frequentemente de contexto entre diferentes assuntos ou camadas mantém meu trabalho interessante.",
+    "help": {
+      "agree": "Variedade de desafios ajuda a manter sua curiosidade ativa e evita tédio.",
+      "exampleAgree": "Em uma mesma semana, você gosta de corrigir um erro de interface, investigar um dado e ajudar a planejar a próxima entrega.",
+      "disagree": "Trocar de assunto o tempo todo quebra seu ritmo; você prefere continuidade profunda em um só foco.",
+      "exampleDisagree": "Na mesma semana, você prefere mergulhar fundo em um único desafio complexo do início ao fim.",
+      "remember": "Avalie o ritmo que te traz mais satisfação ao fim da semana."
+    }
+  },
+  "Q40": {
+    "statement": "Gosto de permanecer em um único domínio técnico até dominar seus casos extremos e sutilezas.",
+    "help": {
+      "agree": "Desbravar as nuances que poucos conhecem dentro de uma área específica te parece muito gratificante.",
+      "exampleAgree": "Você se empolga em entender exatamente como um compilador, kernel ou motor de banco reage em cenários raríssimos.",
+      "disagree": "Você prefere usar as ferramentas em um bom nível e partir para conectar outros domínios e necessidades.",
+      "exampleDisagree": "Você prefere conhecer o suficiente de várias áreas para escolher rápido a combinação certa para cada problema.",
+      "remember": "Responda pelo que combina com sua curiosidade natural."
+    }
+  },
+
+  "Q41": {
+    "statement": "Gosto de experimentar ideias sem um plano fechado, descobrindo o melhor caminho conforme avanço.",
+    "help": {
+      "agree": "Ambiguidade e iteração rápida estimulam sua criatividade; você prefere testar cedo e adaptar.",
+      "exampleAgree": "Ao criar um recurso inédito, você gosta de esboçar duas ou três abordagens rápidas, testar e escolher o caminho depois.",
+      "disagree": "Você rende melhor quando há requisitos claros, critérios de qualidade e um plano bem estruturado antes de começar.",
+      "exampleDisagree": "No mesmo recurso, você prefere definir bem o escopo, o passo a passo e os riscos antes de escrever a primeira linha.",
+      "remember": "Este eixo mede Estrutura & Processo e Exploração & Iteração."
+    }
+  },
+  "Q42": {
+    "statement": "Mudar de direção no meio do projeto ao descobrir algo novo me anima em vez de frustrar.",
+    "help": {
+      "agree": "Você encara adaptações de rota como aprendizado natural de um trabalho exploratório.",
+      "exampleAgree": "Se um teste revela que os usuários precisam de outro fluxo, você topa pivotar o desenho rapidamente com empolgação.",
+      "disagree": "Você prefere estabilidade de escopo para concluir com qualidade o que foi planejado.",
+      "exampleDisagree": "Na mesma situação, você prefere registrar a descoberta para uma próxima etapa e finalizar antes o plano combinado.",
+      "remember": "Pense na sua reação emocional diante de mudanças de escopo."
+    }
+  },
+  "Q43": {
+    "statement": "Me sinto muito mais produtivo quando existem padrões claros, documentação e processos previsíveis.",
+    "help": {
+      "agree": "Organização, checklists, revisões padronizadas e previsibilidade trazem tranquilidade e qualidade ao seu trabalho.",
+      "exampleAgree": "Você gosta de seguir um fluxo definido de especificação, revisão de código e homologação antes de colocar algo no ar.",
+      "disagree": "Processos rígidos demais podem te travar; você prefere autonomia para testar caminhos mais soltos.",
+      "exampleDisagree": "Você prefere um fluxo leve em que pode experimentar e ajustar rapidamente sem preencher várias etapas formais.",
+      "remember": "Estrutura é vital em SRE, segurança e engenharia crítica; exploração brilha em pesquisa, design e startups."
+    }
+  },
+  "Q44": {
+    "statement": "Prefiro resolver problemas inéditos sem receita pronta do que seguir boas práticas já consolidadas.",
+    "help": {
+      "agree": "O desconhecido te motiva — descobrir uma abordagem nova vale mais do que repetir um padrão seguro.",
+      "exampleAgree": "Diante de um desafio técnico raro, você gosta de pesquisar e inventar uma solução original do zero.",
+      "disagree": "Você valoriza soluções comprovadas, confiáveis e bem documentadas em vez de reinventar a roda.",
+      "exampleDisagree": "No mesmo desafio, você prefere aplicar um padrão consolidado da indústria que já foi testado por milhares de equipes.",
+      "remember": "Responda pensando no equilíbrio que você mais aprecia."
+    }
+  },
+  "Q45": {
+    "statement": "Rigor, checklists e previsibilidade de entrega são muito mais confortáveis para mim do que improvisar.",
+    "help": {
+      "agree": "Você gosta de reduzir surpresas planejando com antecedência e verificando cada detalhe com método.",
+      "exampleAgree": "Antes de atualizar um sistema importante, você quer um roteiro passo a passo e um plano claro de reversão se algo falhar.",
+      "disagree": "Você lida bem com improviso e prefere ajustar o avião em pleno voo quando o cenário pede agilidade.",
+      "exampleDisagree": "Em projetos iniciais, você aceita avançar com incertezas e corrigir problemas conforme eles aparecem na prática.",
+      "remember": "Lembre-se de que ambos os estilos têm grande valor em contextos diferentes."
+    }
+  },
+
+  "Q46": {
+    "statement": "Gosto de trabalhar trocando ideias ao vivo, fazendo pareamento e discutindo soluções com a equipe.",
+    "help": {
+      "agree": "A colaboração em tempo real acelera seu raciocínio e torna o trabalho mais envolvente.",
+      "exampleAgree": "Ao encarar um problema difícil, seu primeiro impulso é chamar alguém para rabiscar ideias juntos ou revisar a tela ao vivo.",
+      "disagree": "Você pensa melhor em silêncio e prefere compartilhar uma proposta pronta depois de refletir sozinho.",
+      "exampleDisagree": "Diante do mesmo problema, você prefere pesquisar e testar por conta própria por algumas horas antes de mandar um resumo por texto.",
+      "remember": "Este eixo mede Foco Autônomo e Colaboração Síncrona."
+    }
+  },
+  "Q47": {
+    "statement": "Um dia cheio de interações, alinhamentos e co-criação em grupo me deixa mais motivado do que isolado.",
+    "help": {
+      "agree": "Você recarrega a energia no contato frequente com colegas, designers, clientes ou liderança.",
+      "exampleAgree": "Você gosta de começar o dia em uma conversa de planejamento, trabalhar em dupla e encerrar apresentando o progresso.",
+      "disagree": "Muitas reuniões esgotam sua energia; você precisa de longos blocos contínuos de foco sem interrupções.",
+      "exampleDisagree": "Você prefere um dia com quase nenhuma reunião, trocando atualizações rápidas por escrito e focando em imersão profunda.",
+      "remember": "Não se trata de timidez, mas de qual ritmo te ajuda a render melhor."
+    }
+  },
+  "Q48": {
+    "statement": "Rendo muito melhor quando tenho longos blocos de silêncio e autonomia total para tocar minha tarefa.",
+    "help": {
+      "agree": "Trabalho assíncrono, poucas reuniões e concentração individual profunda são essenciais para seu melhor desempenho.",
+      "exampleAgree": "Para entregar uma solução complexa, você prefere colocar fones, desligar notificações e focar sem interrupções por horas.",
+      "disagree": "Trabalhar muito tempo sozinho reduz seu ritmo; você gosta de validação rápida e interação constante.",
+      "exampleDisagree": "Na mesma tarefa, você prefere checar ideias rapidamente com colegas ao longo do dia em vez de ficar horas isolado.",
+      "remember": "Ambos os estilos se encaixam bem em diferentes especialidades e culturas de empresa."
+    }
+  },
+  "Q49": {
+    "statement": "Prefiro resolver dúvidas em uma conversa rápida de voz/vídeo do que trocando mensagens escritas.",
+    "help": {
+      "agree": "Comunicação síncrona e direta parece mais ágil e natural para você do que longas threads de texto.",
+      "exampleAgree": "Quando surge uma dúvida de requisito, você prefere ligar por 5 minutos e alinhar tudo na hora.",
+      "disagree": "Você prefere escrever e ler explicações bem estruturadas no seu próprio tempo.",
+      "exampleDisagree": "Na mesma situação, você prefere uma mensagem objetiva com contexto e links para analisar com calma antes de responder.",
+      "remember": "Responda pelo estilo que gera menos atrito no seu dia a dia."
+    }
+  },
+  "Q50": {
+    "statement": "Trabalhar de forma assíncrona, principalmente por texto e documentação, é meu ambiente ideal.",
+    "help": {
+      "agree": "Você valoriza registros escritos claros, liberdade de agenda e baixo volume de interrupções ao vivo.",
+      "exampleAgree": "Você adora equipes em que decisões importantes ficam documentadas por escrito em vez de decididas em reuniões sem ata.",
+      "disagree": "Você prefere a dinâmica fluida de reuniões, workshops e discussões abertas ao vivo.",
+      "exampleDisagree": "Você sente que decisões difíceis saem mais rápido e com mais empatia quando todos conversam diretamente em tempo real.",
+      "remember": "Avalie o ambiente em que você se sente mais confortável."
+    }
+  },
+
+  "Q51": {
+    "statement": "No futuro, me imagino mais liderando pessoas, prioridades e estratégia do que executando tecnicamente todo dia.",
+    "help": {
+      "agree": "Sua ambição natural aponta para multiplicar impacto através de gestão, direção e desenvolvimento de equipes.",
+      "exampleAgree": "Daqui a alguns anos, você se imagina gerenciando uma equipe de tecnologia, definindo metas, contratações e carreira das pessoas.",
+      "disagree": "Você prefere permanecer próximo à execução técnica direta mesmo em níveis seniores (trilha IC).",
+      "exampleDisagree": "Daqui a alguns anos, você prefere atuar como Staff/Principal Engineer resolvendo os problemas técnicos mais difíceis sem gerir pessoas.",
+      "remember": "Este eixo separa Trilha Técnica (IC) e Liderança & Gestão."
+    }
+  },
+  "Q52": {
+    "statement": "Tomar decisões sobre quem faz o quê, prazos e prioridades de equipe me parece mais empolgante do que codar.",
+    "help": {
+      "agree": "Organizar pessoas e recursos para atingir objetivos maiores é uma alavanca que te motiva.",
+      "exampleAgree": "Se o projeto atrasar, você prefere renegociar escopo e redistribuir frentes da equipe do que assumir pessoalmente uma tarefa crítica.",
+      "disagree": "Você prefere ter clareza técnica e autonomia para construir a solução em vez de coordenar agendas.",
+      "exampleDisagree": "No mesmo atraso, você prefere mergulhar no problema técnico principal para destravar a entrega diretamente.",
+      "remember": "Liderança e trilha técnica podem alcançar os mesmos níveis de impacto e remuneração."
+    }
+  },
+  "Q53": {
+    "statement": "Prefiro crescer na carreira mantendo a mão na massa técnica sem precisar gerir diretamente pessoas.",
+    "help": {
+      "agree": "A ideia de trocar trabalho prático por reuniões de 1:1, avaliações de desempenho e gestão administrativa não te atrai.",
+      "exampleAgree": "Se pudesse escolher uma promoção hoje, você escolheria maior autonomia técnica e desafios mais complexos em vez de um cargo de gerente.",
+      "disagree": "Você vê a gestão de pessoas e estratégia como uma evolução natural e estimulante.",
+      "exampleDisagree": "Diante da mesma promoção, você adoraria liderar um time e ser responsável pelo crescimento e entrega do grupo.",
+      "remember": "Responda sem pensar em prestígio — pense em como quer gastar suas horas de trabalho."
+    }
+  },
+  "Q54": {
+    "statement": "Me sinto bem em assumir a responsabilidade final pelo desempenho e clima de um time inteiro.",
+    "help": {
+      "agree": "Lidar com conflitos, alinhar expectativas e dar feedbacks difíceis são desafios que você está disposto a abraçar.",
+      "exampleAgree": "Quando duas áreas discordam sobre a prioridade do produto, você se sente confortável em mediar e bater o martelo.",
+      "disagree": "Você prefere não absorver o peso emocional e político de liderar equipes formalmente.",
+      "exampleDisagree": "Na mesma situação, você prefere apresentar argumentos técnicos objetivos e deixar a decisão final com a gestão.",
+      "remember": "Considere o tipo de responsabilidade que te energiza versus drena."
+    }
+  },
+  "Q55": {
+    "statement": "Continuar resolvendo problemas práticos com minhas próprias mãos é mais gratificante do que delegá-los.",
+    "help": {
+      "agree": "Você sente orgulho direto na autoria técnica — projetar, construir, testar e aprimorar você mesmo.",
+      "exampleAgree": "Quando vê uma solução rodando bem, a maior satisfação é saber que foi sua engenharia que tornou aquilo possível.",
+      "disagree": "Você sente tanta ou mais satisfação quando sua liderança permite que o time entregue algo maior do que você faria sozinho.",
+      "exampleDisagree": "Na mesma entrega, seu maior orgulho é ver a equipe confiante e evoluindo graças ao suporte e direção que você deu.",
+      "remember": "Não há hierarquia de valor entre os dois polos."
+    }
+  },
+
+  "Q56": {
+    "statement": "A ideia de construir um produto próprio ou entrar em uma startup inicial me atrai mais do que uma grande empresa.",
+    "help": {
+      "agree": "Você gosta de incerteza controlada, autonomia alta e chance de criar algo novo do zero com impacto rápido.",
+      "exampleAgree": "Se tivesse duas propostas parecidas, você se sentiria mais instigado por uma empresa nova construindo o primeiro produto do mercado.",
+      "disagree": "Você valoriza estabilidade, infraestrutura madura, processos claros e trabalhar em escala consolidada.",
+      "exampleDisagree": "Entre as mesmas propostas, você preferiria uma empresa madura com sistemas usados por milhões de pessoas e plano de carreira estruturado.",
+      "remember": "Este eixo mede Estabilidade & Escala e Risco & Empreendedorismo."
+    }
+  },
+  "Q57": {
+    "statement": "Aceito bem incerteza e mudanças bruscas em troca de mais autonomia e potencial de retorno.",
+    "help": {
+      "agree": "Correr riscos calculados para experimentar oportunidades novas faz parte do seu perfil de carreira.",
+      "exampleAgree": "Você consideraria dedicar tempo a uma ideia arriscada com potencial alto de virar um negócio independente.",
+      "disagree": "Você prefere previsibilidade de renda, metas e escopo para manter equilíbrio e segurança.",
+      "exampleDisagree": "Você prefere investir energia em crescer dentro de ambientes sólidos com menor risco de ruptura.",
+      "remember": "Não confunda prudência com falta de ambição — ambientes de escala oferecem desafios técnicos enormes."
+    }
+  },
+  "Q58": {
+    "statement": "Prefiro trabalhar em sistemas consolidados e de alta escala com estabilidade e previsibilidade.",
+    "help": {
+      "agree": "Ambiente maduro, benefícios claros, governança e impacto em grandes bases de usuários combinam com você.",
+      "exampleAgree": "Você gosta da ideia de garantir que um sistema bancário ou de saúde já consolidado continue confiável para milhões de pessoas.",
+      "disagree": "Você prefere ambientes dinâmicos e mais enxutos onde pode criar do zero com pouca burocracia.",
+      "exampleDisagree": "Você se anima mais montando a primeira versão de uma ideia do que mantendo um ecossistema gigante já pronto.",
+      "remember": "Pense no contexto em que você imagina passar os próximos anos."
+    }
+  },
+  "Q59": {
+    "statement": "Lançar algo novo no mercado e testar se as pessoas pagam por aquilo desperta muito minha curiosidade.",
+    "help": {
+      "agree": "A combinação de criar tecnologia e validar um negócio real no mercado tem forte apelo para você.",
+      "exampleAgree": "Você gosta da ideia de criar um micro-SaaS ou app independente no fim de semana só para ver se consegue seus primeiros clientes.",
+      "disagree": "Você prefere separar o seu trabalho técnico da pressão de vender e validar modelos de negócio.",
+      "exampleDisagree": "Você prefere resolver desafios técnicos relevantes dentro de uma organização já validada comercialmente.",
+      "remember": "Este traço diferencia bem perfis empreendedores/indie de perfis de engenharia em escala."
+    }
+  },
+  "Q60": {
+    "statement": "Segurança financeira, ritmo sustentável e baixo risco de ruptura são prioridades maiores que empreender.",
+    "help": {
+      "agree": "Você prefere construir patrimônio e excelência com constância em ambientes previsíveis.",
+      "exampleAgree": "Você prioriza uma carreira sólida e previsível onde pode planejar sua vida pessoal sem sobressaltos.",
+      "disagree": "Você aceita abrir mão de parte da previsibilidade para apostar em projetos autorais ou crescimento acelerado.",
+      "exampleDisagree": "Você toparia um período mais intenso e incerto se o projeto oferecer grande aprendizado, participação ou liberdade futura.",
+      "remember": "Seja sincero com o seu momento atual — esse eixo pode mudar ao longo da vida."
+    }
+  }
+}

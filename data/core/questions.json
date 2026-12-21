@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0.0",
+  "questions": [
+    { "id": "Q01", "dimensionId": "D01", "tier": "quick", "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q02", "dimensionId": "D01", "tier": "quick", "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q03", "dimensionId": "D01", "tier": "quick", "weight": 1.0, "reverse": true,  "secondaryDimension": null },
+    { "id": "Q04", "dimensionId": "D01", "tier": "full",  "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q05", "dimensionId": "D01", "tier": "full",  "weight": 1.0, "reverse": true,  "secondaryDimension": null },
+
+    { "id": "Q06", "dimensionId": "D02", "tier": "quick", "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q07", "dimensionId": "D02", "tier": "quick", "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q08", "dimensionId": "D02", "tier": "quick", "weight": 1.0, "reverse": true,  "secondaryDimension": null },
+    { "id": "Q09", "dimensionId": "D02", "tier": "full",  "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q10", "dimensionId": "D02", "tier": "full",  "weight": 1.0, "reverse": true,  "secondaryDimension": null },
+
+    { "id": "Q11", "dimensionId": "D03", "tier": "quick", "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q12", "dimensionId": "D03", "tier": "quick", "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q13", "dimensionId": "D03", "tier": "quick", "weight": 1.0, "reverse": true,  "secondaryDimension": null },
+    { "id": "Q14", "dimensionId": "D03", "tier": "full",  "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q15", "dimensionId": "D03", "tier": "full",  "weight": 1.0, "reverse": true,  "secondaryDimension": null },
+
+    { "id": "Q16", "dimensionId": "D04", "tier": "quick", "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q17", "dimensionId": "D04", "tier": "quick", "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q18", "dimensionId": "D04", "tier": "quick", "weight": 1.0, "reverse": true,  "secondaryDimension": null },
+    { "id": "Q19", "dimensionId": "D04", "tier": "full",  "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q20", "dimensionId": "D04", "tier": "full",  "weight": 1.0, "reverse": true,  "secondaryDimension": null },
+
+    { "id": "Q21", "dimensionId": "D05", "tier": "quick", "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q22", "dimensionId": "D05", "tier": "quick", "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q23", "dimensionId": "D05", "tier": "quick", "weight": 1.0, "reverse": true,  "secondaryDimension": null },
+    { "id": "Q24", "dimensionId": "D05", "tier": "full",  "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q25", "dimensionId": "D05", "tier": "full",  "weight": 1.0, "reverse": true,  "secondaryDimension": null },
+
+    { "id": "Q26", "dimensionId": "D06", "tier": "quick", "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q27", "dimensionId": "D06", "tier": "quick", "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q28", "dimensionId": "D06", "tier": "quick", "weight": 1.0, "reverse": true,  "secondaryDimension": null },
+    { "id": "Q29", "dimensionId": "D06", "tier": "full",  "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q30", "dimensionId": "D06", "tier": "full",  "weight": 1.0, "reverse": true,  "secondaryDimension": null },
+
+    { "id": "Q31", "dimensionId": "E01", "tier": "quick", "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q32", "dimensionId": "E01", "tier": "quick", "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q33", "dimensionId": "E01", "tier": "quick", "weight": 1.0, "reverse": true,  "secondaryDimension": null },
+    { "id": "Q34", "dimensionId": "E01", "tier": "full",  "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q35", "dimensionId": "E01", "tier": "full",  "weight": 1.0, "reverse": true,  "secondaryDimension": null },
+
+    { "id": "Q36", "dimensionId": "E02", "tier": "quick", "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q37", "dimensionId": "E02", "tier": "quick", "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q38", "dimensionId": "E02", "tier": "quick", "weight": 1.0, "reverse": true,  "secondaryDimension": null },
+    { "id": "Q39", "dimensionId": "E02", "tier": "full",  "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q40", "dimensionId": "E02", "tier": "full",  "weight": 1.0, "reverse": true,  "secondaryDimension": null },
+
+    { "id": "Q41", "dimensionId": "E03", "tier": "quick", "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q42", "dimensionId": "E03", "tier": "quick", "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q43", "dimensionId": "E03", "tier": "quick", "weight": 1.0, "reverse": true,  "secondaryDimension": null },
+    { "id": "Q44", "dimensionId": "E03", "tier": "full",  "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q45", "dimensionId": "E03", "tier": "full",  "weight": 1.0, "reverse": true,  "secondaryDimension": null },
+
+    { "id": "Q46", "dimensionId": "E04", "tier": "quick", "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q47", "dimensionId": "E04", "tier": "quick", "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q48", "dimensionId": "E04", "tier": "quick", "weight": 1.0, "reverse": true,  "secondaryDimension": null },
+    { "id": "Q49", "dimensionId": "E04", "tier": "full",  "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q50", "dimensionId": "E04", "tier": "full",  "weight": 1.0, "reverse": true,  "secondaryDimension": null },
+
+    { "id": "Q51", "dimensionId": "E05", "tier": "quick", "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q52", "dimensionId": "E05", "tier": "quick", "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q53", "dimensionId": "E05", "tier": "quick", "weight": 1.0, "reverse": true,  "secondaryDimension": null },
+    { "id": "Q54", "dimensionId": "E05", "tier": "full",  "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q55", "dimensionId": "E05", "tier": "full",  "weight": 1.0, "reverse": true,  "secondaryDimension": null },
+
+    { "id": "Q56", "dimensionId": "E06", "tier": "quick", "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q57", "dimensionId": "E06", "tier": "quick", "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q58", "dimensionId": "E06", "tier": "quick", "weight": 1.0, "reverse": true,  "secondaryDimension": null },
+    { "id": "Q59", "dimensionId": "E06", "tier": "full",  "weight": 1.0, "reverse": false, "secondaryDimension": null },
+    { "id": "Q60", "dimensionId": "E06", "tier": "full",  "weight": 1.0, "reverse": true,  "secondaryDimension": null }
+  ]
+}

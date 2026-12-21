@@ -1,0 +1,752 @@
+{
+  "backend-engineer": {
+    "title": "Engenheiro(a) de Software Back-end",
+    "tagline": "Regras de negócio, APIs, bancos de dados e integridade lógica nos bastidores.",
+    "summary": "Projeta, constrói e mantém os serviços, APIs e bancos de dados que processam dados e regras de negócio invisíveis ao usuário final, garantindo desempenho, consistência e manutenibilidade.",
+    "dailyWork": [
+      "Modelar endpoints, contratos de integração e esquemas de banco de dados.",
+      "Implementar regras de negócio, filas assíncronas e lógica de autenticação.",
+      "Revisar código, escrever testes automatizados e otimizar consultas lentas.",
+      "Investigar logs e corrigir gargalos ou bugs em produção."
+    ],
+    "energizers": [
+      "Resolver problemas lógicos bem definidos e casos de borda complexos.",
+      "Deixar um sistema estável, limpo e previsível sob alta demanda.",
+      "Trabalhar com foco profundo sem depender de refinamentos visuais."
+    ],
+    "frictionPoints": [
+      "Pouco retorno visual direto para quem gosta de ver telas prontas rapidamente.",
+      "Manutenção de sistemas legados e migrações delicadas de dados."
+    ],
+    "beginnerPath": [
+      "Dominar lógica de programação e uma linguagem back-end (Python, JS/TS, Go, Java ou C#).",
+      "Aprender SQL, modelagem relacional e construção de APIs HTTP/REST.",
+      "Praticar testes automatizados, Git e deploy simples em nuvem."
+    ],
+    "seniorPath": [
+      "Aprofundar consistência distribuída, mensageria, caching e observabilidade.",
+      "Dominar otimização de banco de dados, arquitetura evolutiva e contratos resilientes."
+    ],
+    "relatedSlugs": ["software-architect", "fullstack-product-engineer", "data-engineer"]
+  },
+  "frontend-engineer": {
+    "title": "Engenheiro(a) Front-end",
+    "tagline": "Interfaces web responsivas, acessíveis, rápidas e agradáveis de usar.",
+    "summary": "Transforma fluxos e designs em aplicações web reais no navegador, equilibrando precisão visual, estado da aplicação, acessibilidade e performance para quem interage com o produto.",
+    "dailyWork": [
+      "Construir componentes reutilizáveis e layouts responsivos fiéis ao design.",
+      "Gerenciar estado da interface, formulários, validação e chamadas de API.",
+      "Cuidar de acessibilidade (teclado, leitores de tela, contraste) e fluidez.",
+      "Medir e otimizar velocidade de carregamento e interações no navegador."
+    ],
+    "energizers": [
+      "Ver mudanças ganharem vida imediatamente na tela.",
+      "Polir microinterações, tipografia e clareza de fluxos.",
+      "Impactar diretamente a percepção de qualidade dos usuários."
+    ],
+    "frictionPoints": [
+      "Mudanças rápidas no ecossistema de frameworks e ferramentas web.",
+      "Lidar com diferenças sutis entre navegadores e telas pequenas."
+    ],
+    "beginnerPath": [
+      "Aprender bem HTML semântico, CSS moderno (Flexbox/Grid) e JavaScript ES6+.",
+      "Estudar acessibilidade básica, consumo de APIs e um framework moderno.",
+      "Construir interfaces completas e responsivas do zero."
+    ],
+    "seniorPath": [
+      "Dominar design systems, arquitetura front-end, Web Performance e Core Web Vitals.",
+      "Liderar padrões de acessibilidade, testes E2E e DX da equipe."
+    ],
+    "relatedSlugs": ["design-engineer", "product-ux-designer", "fullstack-product-engineer"]
+  },
+  "fullstack-product-engineer": {
+    "title": "Engenheiro(a) Full-Stack / Product Engineer",
+    "tagline": "Autonomia ponta a ponta da interface ao banco com foco em impacto de produto.",
+    "summary": "Atua atravessando front-end, back-end, banco e publicação para entregar funcionalidades inteiras com rapidez e forte visão do problema real do usuário.",
+    "dailyWork": [
+      "Entregar recursos completos desde o desenho da tela até a tabela no banco.",
+      "Protótipar rápido, colocar em produção e ajustar com feedback dos usuários.",
+      "Conectar métricas de uso ao impacto das entregas técnicas.",
+      "Alternar entre correção de UX, ajuste de API e automação de deploy."
+    ],
+    "energizers": [
+      "Ver uma ideia sair do zero e chegar ao usuário final sem depender de várias mãos.",
+      "Variedade de desafios entre camadas técnicas e produto.",
+      "Ciclos curtos de feedback e impacto mensurável."
+    ],
+    "frictionPoints": [
+      "Risco de sobrecarga ou superficialidade ao trocar de contexto toda hora.",
+      "Frustração em empresas muito compartimentadas com repasses lentos."
+    ],
+    "beginnerPath": [
+      "Construir aplicações web pequenas ponta a ponta (HTML/CSS/JS + API + banco).",
+      "Aprender Git, autenticação básica, validação de formulários e deploy.",
+      "Entrevistar usuários reais sobre o que você construiu."
+    ],
+    "seniorPath": [
+      "Desenvolver olhar de produto, priorização técnica e arquitetura pragmática.",
+      "Saber quando simplificar escopo e quando aprofundar uma camada crítica."
+    ],
+    "relatedSlugs": ["indie-tech-founder", "backend-engineer", "frontend-engineer"]
+  },
+  "mobile-engineer": {
+    "title": "Desenvolvedor(a) Mobile iOS/Android",
+    "tagline": "Experiências nativas e fluidas na palma da mão com restrições reais de dispositivo.",
+    "summary": "Desenvolve aplicativos para smartphones e tablets lidando com gestos, animações nativas, funcionamento offline, notificações, câmera, sensores e consumo de bateria.",
+    "dailyWork": [
+      "Implementar telas, navegação por gestos e animações suaves em iOS/Android.",
+      "Gerenciar cache local, sincronização offline e consumo de bateria/rede.",
+      "Integrar recursos nativos como biometria, localização e notificações.",
+      "Publicar versões nas lojas e acompanhar falhas em aparelhos variados."
+    ],
+    "energizers": [
+      "Testar o próprio app diretamente no celular e sentir a fluidez física.",
+      "Equilibrar qualidade visual de interface com cuidado técnico de desempenho.",
+      "Resolver desafios de conectividade instável e hardware variado."
+    ],
+    "frictionPoints": [
+      "Processos burocráticos de revisão em lojas de aplicativos.",
+      "Fragmentação de tamanhos de tela, versões de SO e aparelhos antigos."
+    ],
+    "beginnerPath": [
+      "Escolher um caminho inicial (Swift/iOS, Kotlin/Android, Flutter ou React Native).",
+      "Praticar navegação, consumo de APIs, armazenamento local e responsividade.",
+      "Publicar ou distribuir um app simples para teste real."
+    ],
+    "seniorPath": [
+      "Aprofundar arquitetura offline-first, renderização, CI/CD mobile e segurança local.",
+      "Otimizar startup time, memória e observabilidade de crashes."
+    ],
+    "relatedSlugs": ["frontend-engineer", "design-engineer", "fullstack-product-engineer"]
+  },
+  "software-architect": {
+    "title": "Arquiteto(a) de Software & Sistemas Distribuídos",
+    "tagline": "Desenho estrutural, trade-offs de escala e coerência técnica entre times.",
+    "summary": "Define fronteiras de sistemas, padrões de integração e decisões estruturais de longo prazo, equilibrando requisitos de escala, custo, segurança e produtividade das equipes.",
+    "dailyWork": [
+      "Mapear domínios, fluxos de dados e contratos entre múltiplos serviços.",
+      "Escrever documentos de decisão técnica (RFCs/ADRs) explicando trade-offs.",
+      "Apoiar equipes na resolução de gargalos estruturais e dívida técnica.",
+      "Alinhar visão arquitetural com metas de crescimento e risco do negócio."
+    ],
+    "energizers": [
+      "Enxergar o quadro completo e conectar decisões técnicas ao futuro do produto.",
+      "Simplificar sistemas caóticos em blocos independentes e previsíveis.",
+      "Debater trade-offs profundos sem perder pragmatismo."
+    ],
+    "frictionPoints": [
+      "Afastamento gradual da escrita diária de código se a cultura não incentivar hands-on.",
+      "Precisar convencer várias equipes sem necessariamente ter autoridade formal."
+    ],
+    "beginnerPath": [
+      "Construir base sólida como dev (back-end, testes, bancos e deploy).",
+      "Estudar padrões de projeto, arquitetura limpa e modelagem de domínio.",
+      "Praticar documentar o 'porquê' de cada decisão técnica importante."
+    ],
+    "seniorPath": [
+      "Dominar sistemas distribuídos, tolerância a falhas, FinOps e governança leve.",
+      "Aprimorar comunicação executiva e facilitação de decisões entre times."
+    ],
+    "relatedSlugs": ["backend-engineer", "solutions-architect", "sre"]
+  },
+  "data-engineer": {
+    "title": "Engenheiro(a) de Dados",
+    "tagline": "Pipelines confiáveis, modelagem analítica e fundação de dados em escala.",
+    "summary": "Constrói e opera a infraestrutura que coleta, limpa, transforma e disponibiliza grandes volumes de dados com qualidade e rastreabilidade para analytics e inteligência artificial.",
+    "dailyWork": [
+      "Desenvolver pipelines de ingestão e transformação (ETL/ELT).",
+      "Modelar data warehouses, lakehouses e tabelas otimizadas para consulta.",
+      "Garantir testes de qualidade, linhagem e monitoramento de atrasos nos dados.",
+      "Otimizar custos e desempenho de processamento em lote e streaming."
+    ],
+    "energizers": [
+      "Organizar fontes caóticas em uma base única, limpa e confiável.",
+      "Unir engenharia de software rigorosa com escala de dados.",
+      "Ver analistas e modelos de IA rodando rápido graças à sua arquitetura."
+    ],
+    "frictionPoints": [
+      "Dados externos quebrando silenciosamente por mudanças em outros sistemas.",
+      "Pouco destaque visual em comparação a modelos de IA ou produtos finais."
+    ],
+    "beginnerPath": [
+      "Dominar SQL avançado, Python e fundamentos de modelagem dimensional.",
+      "Construir pipelines simples com agendamento e testes de qualidade.",
+      "Aprender conceitos de cloud storage e bancos analíticos."
+    ],
+    "seniorPath": [
+      "Aprofundar streaming (Kafka/Flink), processamento distribuído e data contracts.",
+      "Implementar governança prática, catalogação e otimização de custos em nuvem."
+    ],
+    "relatedSlugs": ["backend-engineer", "data-scientist", "ml-ai-engineer"]
+  },
+  "data-scientist": {
+    "title": "Cientista de Dados",
+    "tagline": "Hipóteses, estatística aplicada e modelos preditivos guiados por evidência.",
+    "summary": "Investiga perguntas complexas de negócio usando estatística, experimentação (testes A/B) e modelagem preditiva para transformar incerteza em decisões e previsões confiáveis.",
+    "dailyWork": [
+      "Explorar bases de dados para testar hipóteses e encontrar relações causais.",
+      "Planejar e interpretar experimentos A/B e métricas de impacto.",
+      "Treinar, validar e comparar modelos estatísticos e de machine learning.",
+      "Comunicar descobertas e limitações de forma clara para lideranças."
+    ],
+    "energizers": [
+      "Descobrir padrões surpreendentes que derrubam suposições antigas.",
+      "Combinar rigor analítico com curiosidade investigativa.",
+      "Resolver problemas abertos sem uma única resposta exata."
+    ],
+    "frictionPoints": [
+      "Gastar boa parte do tempo limpando dados antes de modelar.",
+      "Modelos excelentes que não vão para produção por falta de alinhamento."
+    ],
+    "beginnerPath": [
+      "Fortalecer probabilidade, estatística descritiva/inferencial e SQL.",
+      "Aprender Python (pandas, visualização e scikit-learn) em projetos reais.",
+      "Praticar contar uma história clara a partir dos números."
+    ],
+    "seniorPath": [
+      "Dominar inferência causal, séries temporais, validação robusta e desenho experimental.",
+      "Conectar métricas de modelo diretamente a impacto financeiro ou de produto."
+    ],
+    "relatedSlugs": ["ml-ai-engineer", "data-analyst-bi", "ai-cs-researcher"]
+  },
+  "data-analyst-bi": {
+    "title": "Analista de Dados & BI",
+    "tagline": "Métricas claras, painéis estratégicos e tradução de números em decisão.",
+    "summary": "Conecta dados às perguntas diárias de negócio, criando indicadores consistentes, dashboards objetivos e análises que ajudam equipes a enxergar o que está funcionando e onde agir.",
+    "dailyWork": [
+      "Escrever consultas SQL para responder perguntas de produto, marketing e operações.",
+      "Construir e manter dashboards claros e confiáveis.",
+      "Padronizar definições de KPIs entre áreas diferentes.",
+      "Apresentar diagnósticos acionáveis e acompanhar resultados ao longo do tempo."
+    ],
+    "energizers": [
+      "Ajudar pessoas a tomarem decisões melhores com base em fatos.",
+      "Simplificar relatórios confusos em uma visualização imediatamente clara.",
+      "Interação constante com diferentes áreas do negócio."
+    ],
+    "frictionPoints": [
+      "Pedidos urgentes e repetitivos de planilhas sem tempo para análise profunda.",
+      "Divergências políticas quando áreas diferentes definem a mesma métrica."
+    ],
+    "beginnerPath": [
+      "Dominar SQL, planilhas avançadas e fundamentos de visualização de dados.",
+      "Aprender uma ferramenta de BI (Looker, Power BI, Metabase ou Tableau).",
+      "Praticar resumir insights em recomendações práticas."
+    ],
+    "seniorPath": [
+      "Avançar para analytics engineering (dbt), modelagem semântica e storytelling executivo.",
+      "Influenciar estratégia trimestral e cultura orientada a dados."
+    ],
+    "relatedSlugs": ["data-scientist", "technical-pm", "data-engineer"]
+  },
+  "ml-ai-engineer": {
+    "title": "Engenheiro(a) de Machine Learning & IA Aplicada",
+    "tagline": "Modelos inteligentes em produção com engenharia confiável e mensurável.",
+    "summary": "Leva modelos de machine learning e LLMs do notebook para sistemas reais em produção, cuidando de avaliação, latência, custo, escalabilidade e monitoramento contra degradação.",
+    "dailyWork": [
+      "Preparar datasets, pipelines de treino e suítes automáticas de avaliação.",
+      "Servir modelos e fluxos com IA (APIs, RAG, agentes ou classificadores) em baixa latência.",
+      "Monitorar qualidade das saídas, desvios de dados e custo por requisição.",
+      "Colaborar com engenharia de software e produto para integrar IA com segurança."
+    ],
+    "energizers": [
+      "Ver um modelo resolvendo um problema real em produção para milhares de pessoas.",
+      "Combinar ciência/probabilidade com engenharia de software sólida.",
+      "Experimentar e medir objetivamente cada ganho de qualidade."
+    ],
+    "frictionPoints": [
+      "Alta velocidade de novidades na área exigindo filtragem constante do que é hype.",
+      "Depurar comportamentos probabilísticos difíceis de reproduzir."
+    ],
+    "beginnerPath": [
+      "Construir base sólida em Python, APIs, Git e fundamentos de ML.",
+      "Aprender avaliação de modelos, embeddings e integração prática de IA.",
+      "Publicar uma aplicação simples com métricas reais de qualidade."
+    ],
+    "seniorPath": [
+      "Dominar MLOps, quantização, fine-tuning, avaliação offline/online e arquitetura de inferência.",
+      "Equilibrar precisão, latência, privacidade e custo em larga escala."
+    ],
+    "relatedSlugs": ["data-scientist", "ai-cs-researcher", "data-engineer"]
+  },
+  "ai-cs-researcher": {
+    "title": "Pesquisador(a) em Computação & IA",
+    "tagline": "Fundamentos matemáticos, descoberta científica e fronteiras do conhecimento.",
+    "summary": "Investiga perguntas abertas em algoritmos, inteligência artificial, sistemas, criptografia ou linguagens, propondo métodos inéditos, experimentos rigorosos e publicações científicas.",
+    "dailyWork": [
+      "Ler artigos científicos recentes e identificar lacunas nos métodos atuais.",
+      "Formular novas hipóteses, provas matemáticas ou arquiteturas experimentais.",
+      "Executar baterias de experimentos controlados e análises de ablação.",
+      "Escrever artigos, revisões por pares e código de referência reproduzível."
+    ],
+    "energizers": [
+      "Mergulhar fundo em um problema sem resposta pronta na literatura.",
+      "Entender o 'porquê' fundamental por trás de um fenômeno computacional.",
+      "Autonomia intelectual e descoberta original."
+    ],
+    "frictionPoints": [
+      "Ciclos longos de retorno e risco de hipóteses não funcionarem após semanas.",
+      "Distância eventual entre resultados acadêmicos e uso imediato em produto."
+    ],
+    "beginnerPath": [
+      "Aprofundar matemática discreta, álgebra linear, cálculo e probabilidade.",
+      "Participar de iniciação científica, reprodução de papers e leitura crítica.",
+      "Dominar Python/PyTorch ou C++ conforme o subdomínio de pesquisa."
+    ],
+    "seniorPath": [
+      "Publicar e revisar em conferências de referência e liderar linhas de pesquisa.",
+      "Traduzir avanços teóricos em benchmarks abertos e aplicações de alto impacto."
+    ],
+    "relatedSlugs": ["ml-ai-engineer", "data-scientist", "software-architect"]
+  },
+  "devops-platform-engineer": {
+    "title": "Engenheiro(a) DevOps / Plataforma",
+    "tagline": "Automação, infraestrutura como código e plataformas internas que aceleram times.",
+    "summary": "Cria e mantém os alicerces que permitem às equipes desenvolver, testar, publicar e operar software com segurança, velocidade e padronização usando nuvem e automação.",
+    "dailyWork": [
+      "Construir pipelines de CI/CD para testes e deploys seguros e automáticos.",
+      "Provisionar infraestrutura como código (Terraform, OpenTofu, CloudFormation).",
+      "Gerenciar contêineres, orquestração e plataformas internas de autoatendimento.",
+      "Otimizar tempos de build, custos de nuvem e segurança do fluxo de entrega."
+    ],
+    "energizers": [
+      "Eliminar horas de trabalho manual repetitivo com uma boa automação.",
+      "Entender e controlar toda a jornada do código até a produção.",
+      "Ver dezenas de devs entregando mais rápido graças à sua plataforma."
+    ],
+    "frictionPoints": [
+      "Ser acionado às pressas quando um deploy ou pipeline trava a entrega.",
+      "Convencer equipes a adotarem padrões comuns sem parecer burocrático."
+    ],
+    "beginnerPath": [
+      "Aprender Linux, Git, redes básicas e shell scripting.",
+      "Dominar Docker, conceitos básicos de nuvem e um pipeline CI/CD simples.",
+      "Praticar infraestrutura como código em um projeto pessoal."
+    ],
+    "seniorPath": [
+      "Projetar Internal Developer Platforms (IDPs), Kubernetes, GitOps e FinOps.",
+      "Tratar a plataforma como produto interno com métricas de experiência do dev."
+    ],
+    "relatedSlugs": ["sre", "cloud-network-engineer", "backend-engineer"]
+  },
+  "sre": {
+    "title": "Site Reliability Engineer (SRE)",
+    "tagline": "Confiabilidade, observabilidade e resposta serena a falhas em larga escala.",
+    "summary": "Aplica engenharia de software à operação de sistemas críticos para garantir disponibilidade, latência saudável, prevenção de incidentes e capacidade de recuperação rápida.",
+    "dailyWork": [
+      "Definir e monitorar indicadores de confiabilidade (SLIs, SLOs e error budgets).",
+      "Construir dashboards de observabilidade (métricas, logs e traces) e alertas úteis.",
+      "Conduzir resposta a incidentes e revisões sem culpa (post-mortems).",
+      "Automatizar operações recorrentes para reduzir trabalho manual repetitivo (toil)."
+    ],
+    "energizers": [
+      "Manter calma e raciocínio cirúrgico ao diagnosticar uma falha complexa.",
+      "Transformar caos operacional em sistemas previsíveis e autorrecuperáveis.",
+      "Proteger a experiência contínua de grandes bases de usuários."
+    ],
+    "frictionPoints": [
+      "Rotinas de plantão (on-call) exigindo disciplina e limites saudáveis.",
+      "Tensão entre acelerar lançamentos e preservar estabilidade."
+    ],
+    "beginnerPath": [
+      "Aprender Linux, redes (DNS/HTTP/TLS), programação para automação e métricas.",
+      "Estudar conceitos de logs, alertas e bancos em produção.",
+      "Simular falhas simples e praticar diagnóstico estruturado."
+    ],
+    "seniorPath": [
+      "Dominar engenharia do caos, capacidade global, disaster recovery e cultura de confiabilidade.",
+      "Reduzir fadiga de alertas e orientar arquitetura resiliente desde o design."
+    ],
+    "relatedSlugs": ["devops-platform-engineer", "secops-blue-team", "cloud-network-engineer"]
+  },
+  "cloud-network-engineer": {
+    "title": "Engenheiro(a) de Cloud & Redes",
+    "tagline": "Conectividade, topologias seguras e fundação de nuvem resiliente.",
+    "summary": "Projeta e administra redes corporativas, conectividade híbrida, roteamento, balanceamento de carga e arquiteturas base em provedores de nuvem.",
+    "dailyWork": [
+      "Desenhar sub-redes, VPCs, VPNs, firewalls e regras de roteamento.",
+      "Configurar balanceadores de carga, CDNs e políticas de DNS.",
+      "Garantir isolamento de tráfego, redundância multi-região e alta disponibilidade.",
+      "Diagnosticar latência, perda de pacotes e gargalos de conectividade."
+    ],
+    "energizers": [
+      "Entender com precisão o caminho exato que cada pacote percorre.",
+      "Construir topologias limpas, seguras e quase impossíveis de derrubar.",
+      "Resolução técnica objetiva e estruturada."
+    ],
+    "frictionPoints": [
+      "Janelas de manutenção noturnas para alterações críticas de rede.",
+      "Documentação extensa e forte peso de conformidade em grandes organizações."
+    ],
+    "beginnerPath": [
+      "Dominar fundamentos de redes (TCP/IP, DNS, HTTP, sub-redes e roteamento).",
+      "Aprender Linux e serviços essenciais de rede em um provedor de nuvem.",
+      "Praticar montagem de topologias isoladas e seguras em laboratório."
+    ],
+    "seniorPath": [
+      "Aprofundar conectividade multi-cloud, BGP, Zero Trust networking e automação de rede.",
+      "Otimizar latência global e resiliência contra quedas regionais."
+    ],
+    "relatedSlugs": ["devops-platform-engineer", "sre", "secops-blue-team"]
+  },
+  "embedded-iot-engineer": {
+    "title": "Engenheiro(a) de Sistemas Embarcados & IoT",
+    "tagline": "Software próximo ao hardware, sensores, tempo real e máxima eficiência.",
+    "summary": "Desenvolve firmware e software que controlam dispositivos físicos — de sensores industriais e wearables a robótica e automóveis — respeitando limites estritos de memória, energia e latência.",
+    "dailyWork": [
+      "Escrever firmware em C, C++ ou Rust para microcontroladores e placas dedicadas.",
+      "Integrar sensores, atuadores e protocolos (I2C, SPI, UART, BLE, MQTT).",
+      "Depurar sinais elétricos, temporização e consumo de bateria em bancada.",
+      "Projetar atualizações seguras de firmware para frotas conectadas."
+    ],
+    "energizers": [
+      "Ver seu código movimentar ou medir algo no mundo físico real.",
+      "Otimizar cada byte de memória e ciclo de CPU com precisão artesanal.",
+      "Foco profundo e autonomia na resolução de problemas concretos."
+    ],
+    "frictionPoints": [
+      "Depuração mais lenta e dependente de hardware físico disponível.",
+      "Ciclos de fabricação mais longos e erros caros após envio do dispositivo."
+    ],
+    "beginnerPath": [
+      "Estudar eletrônica básica, C/C++ e lógica digital.",
+      "Montar projetos práticos com microcontroladores (ESP32, Arduino ou STM32).",
+      "Aprender comunicação serial, sensores simples e leitura de datasheets."
+    ],
+    "seniorPath": [
+      "Dominar RTOS, Embedded Linux, Rust embarcado, boot seguro e certificação industrial.",
+      "Arquitetar frotas IoT confiáveis com atualização OTA resiliente."
+    ],
+    "relatedSlugs": ["game-graphics-dev", "cloud-network-engineer", "devops-platform-engineer"]
+  },
+  "secops-blue-team": {
+    "title": "Engenheiro(a) de Cibersegurança Defensiva / Blue Team",
+    "tagline": "Detecção de ameaças, proteção contínua e resposta disciplinada a incidentes.",
+    "summary": "Protege sistemas, redes e dados organizacionais contra ataques reais por meio de monitoramento, detecção de anomalias, hardening e resposta rápida a incidentes de segurança.",
+    "dailyWork": [
+      "Monitorar eventos e alertas de segurança (SIEM/EDR) investigando anomalias.",
+      "Fortalecer configurações (hardening) e controles de acesso e identidade.",
+      "Responder a incidentes contenção, erradicação e análise forense básica.",
+      "Aplicar normas de conformidade e melhorar continuamente regras de detecção."
+    ],
+    "energizers": [
+      "Unir mentalidade investigativa com propósito claro de proteção.",
+      "Antecipar movimentos de atacantes e fechar brechas silenciosas.",
+      "Trabalhar com rigor metódico e alta responsabilidade."
+    ],
+    "frictionPoints": [
+      "Volume elevado de falsos positivos se a automação não estiver calibrada.",
+      "Pressão alta em incidentes reais ou auditorias rigorosas."
+    ],
+    "beginnerPath": [
+      "Aprender redes, Linux/Windows, gestão de identidades e fundamentos de segurança.",
+      "Praticar análise de logs e resposta a alertas em laboratórios defensivos.",
+      "Conhecer frameworks básicos como NIST, ISO 27001 e MITRE ATT&CK."
+    ],
+    "seniorPath": [
+      "Avançar em Threat Hunting, Detection Engineering, forense digital e arquitetura Zero Trust.",
+      "Automação de resposta (SOAR) e coordenação de crises executivas."
+    ],
+    "relatedSlugs": ["appsec-pentester", "sre", "cloud-network-engineer"]
+  },
+  "appsec-pentester": {
+    "title": "Especialista em Segurança Ofensiva / AppSec & Pentest",
+    "tagline": "Pensamento adversarial para encontrar brechas antes que sejam exploradas.",
+    "summary": "Testa aplicações, APIs e infraestruturas sob a ótica de um atacante ético, combinando auditoria de código, modelagem de ameaças e exploração controlada para corrigir falhas na raiz.",
+    "dailyWork": [
+      "Conduzir testes de intrusão em aplicações web, APIs, mobile e nuvem.",
+      "Revisar código e arquiteturas buscando falhas de autenticação e autorização.",
+      "Realizar sessões de Threat Modeling com times de engenharia.",
+      "Documentar provas de conceito objetivas e orientar correções definitivas."
+    ],
+    "energizers": [
+      "A adrenalina intelectual de quebrar uma suposição técnica complexa.",
+      "Liberdade exploratória dentro de um escopo ético bem definido.",
+      "Fazer sistemas reais ficarem estruturalmente mais difíceis de atacar."
+    ],
+    "frictionPoints": [
+      "Escrever relatórios claros e detalhados pode ser menos empolgante que testar.",
+      "Frustração quando brechas apontadas demoram a ser priorizadas pelos times."
+    ],
+    "beginnerPath": [
+      "Entender como a web e APIs funcionam por dentro (HTTP, cookies, auth, SQL).",
+      "Estudar OWASP Top 10 e praticar em plataformas éticas (ex.: CTFs e labs).",
+      "Aprender leitura básica de código em pelo menos uma linguagem web."
+    ],
+    "seniorPath": [
+      "Especializar-se em AppSec em escala, revisão de criptografia, Red Team ou pesquisa de 0-days.",
+      "Incorporar segurança preventiva direto nos pipelines e bibliotecas internas."
+    ],
+    "relatedSlugs": ["secops-blue-team", "backend-engineer", "qa-sdet"]
+  },
+  "qa-sdet": {
+    "title": "Engenheiro(a) de Qualidade & Automação (QA / SDET)",
+    "tagline": "Redes de segurança automatizadas e rigor para evitar bugs em produção.",
+    "summary": "Combina olhar crítico de produto com engenharia de software para construir testes automatizados, validar casos extremos e elevar a confiança de cada entrega.",
+    "dailyWork": [
+      "Projetar e programar suítes de testes automatizados (API, integração e E2E).",
+      "Antecipar cenários de erro ainda na fase de especificação.",
+      "Integrar verificações de qualidade e performance ao pipeline de CI/CD.",
+      "Investigar falhas intermitentes e padronizar práticas de qualidade na equipe."
+    ],
+    "energizers": [
+      "Interceptar um erro sutil antes que ele afete milhares de pessoas.",
+      "Transformar testes manuais repetitivos em automação rápida e confiável.",
+      "Garantir tranquilidade nos dias de lançamento."
+    ],
+    "frictionPoints": [
+      "Testes E2E instáveis (flaky) exigindo manutenção paciente.",
+      "Prazos apertados em que equipes tentam encurtar a etapa de validação."
+    ],
+    "beginnerPath": [
+      "Aprender fundamentos de teste, design de cenários e documentação de bugs.",
+      "Estudar programação básica, APIs HTTP e automação (Playwright, Cypress ou pytest).",
+      "Integrar testes simples ao Git e CI."
+    ],
+    "seniorPath": [
+      "Arquitetar estratégias globais de qualidade, testes de carga e contratos.",
+      "Disseminar cultura de qualidade shift-left junto a devs e produto."
+    ],
+    "relatedSlugs": ["sre", "backend-engineer", "secops-blue-team"]
+  },
+  "game-graphics-dev": {
+    "title": "Desenvolvedor(a) de Jogos & Computação Gráfica",
+    "tagline": "Simulação em tempo real, matemática visual e performance extrema quadro a quadro.",
+    "summary": "Constrói sistemas interativos em tempo real, shaders, física, motores de renderização e mecânicas de jogo onde estética visual, lógica matemática e alta performance caminham juntas.",
+    "dailyWork": [
+      "Implementar mecânicas, IA de personagens, física e sistemas de interface do jogo.",
+      "Programar shaders e otimizar pipelines de renderização 2D/3D.",
+      "Investigar quedas de taxa de quadros (FPS) e uso de memória/GPU.",
+      "Iterar rapidamente em protótipos divertidos e responsivos."
+    ],
+    "energizers": [
+      "Combinar lógica matemática intensa com resultado visual e sensorial único.",
+      "Desafios criativos de otimização próximos à GPU e CPU.",
+      "Explorar mundos interativos e simulações originais."
+    ],
+    "frictionPoints": [
+      "Prazos intensos (crunch) em alguns estúdios e mercado competitivo.",
+      "Depuração complexa envolvendo estado em tempo real e física."
+    ],
+    "beginnerPath": [
+      "Praticar programação em C#, C++ ou GDScript usando Godot, Unity ou Unreal.",
+      "Estudar vetores, matrizes, trigonometria e loop de jogo.",
+      "Concluir pequenos jogos jogáveis do início ao fim."
+    ],
+    "seniorPath": [
+      "Aprofundar Vulkan/DirectX/WebGPU, renderização fisicamente baseada e otimização.",
+      "Arquitetar ferramentas de engine, rede multiplayer ou sistemas procedurais."
+    ],
+    "relatedSlugs": ["embedded-iot-engineer", "design-engineer", "frontend-engineer"]
+  },
+  "product-ux-designer": {
+    "title": "Designer de Produto & UX/UI",
+    "tagline": "Empatia com usuários, clareza de fluxos e estética orientada a problema.",
+    "summary": "Pesquisa necessidades reais, organiza a arquitetura da informação, prototipa fluxos e define a linguagem visual e interativa que torna um produto simples, inclusivo e desejável.",
+    "dailyWork": [
+      "Conduzir entrevistas, pesquisas exploratórias e testes de usabilidade.",
+      "Desenhar fluxos, wireframes e protótipos interativos de alta fidelidade.",
+      "Manter componentes de design system e diretrizes de acessibilidade.",
+      "Colaborar de perto com produto e engenharia durante a implementação."
+    ],
+    "energizers": [
+      "Ver alguém entender e usar facilmente um fluxo que antes era confuso.",
+      "Traduzir problemas humanos em interfaces claras e elegantes.",
+      "Co-criação dinâmica com usuários, PMs e devs."
+    ],
+    "frictionPoints": [
+      "Defesa constante do tempo de pesquisa diante de urgências de entrega.",
+      "Lidar com opiniões subjetivas quando não há métricas ou testes claros."
+    ],
+    "beginnerPath": [
+      "Estudar princípios de usabilidade, hierarquia visual, tipografia e acessibilidade.",
+      "Dominar prototipação (Figma) e testes rápidos com pessoas reais.",
+      "Montar estudos de caso focados no raciocínio por trás de cada decisão."
+    ],
+    "seniorPath": [
+      "Liderar estratégia de experiência ponta a ponta, research ops e design systems.",
+      "Conectar decisões de design diretamente a métricas de retenção e adoção."
+    ],
+    "relatedSlugs": ["design-engineer", "frontend-engineer", "technical-pm"]
+  },
+  "design-engineer": {
+    "title": "Design Engineer / Creative Technologist",
+    "tagline": "A ponte rara entre craft de design visual e código de interface de produção.",
+    "summary": "Une sensibilidade estética de designer com domínio técnico de engenharia para prototipar interações reais direto no código, refinar detalhes táteis e elevar o padrão de produto.",
+    "dailyWork": [
+      "Prototipar interações complexas, animações e micro-estados direto no navegador.",
+      "Manter design systems vivos sincronizando tokens, Figma e código.",
+      "Colaborar com designers e engenheiros fechando a lacuna entre ideia e execução.",
+      "Explorar experimentos visuais, visualização criativa e ferramentas internas."
+    ],
+    "energizers": [
+      "Não precisar traduzir uma ideia em PDF: você mesmo desenha e codifica a sensação exata.",
+      "Liberdade criativa combinada com rigor técnico.",
+      "Obsessão positiva pelos pequenos detalhes que tornam um app memorável."
+    ],
+    "frictionPoints": [
+      "Papel ainda pouco padronizado em empresas mais tradicionais.",
+      "Necessidade de equilibrar dois conjuntos amplos de habilidades em evolução."
+    ],
+    "beginnerPath": [
+      "Unir base forte de CSS/JS/animações com fundamentos de tipografia e UX.",
+      "Construir protótipos interativos reais e bibliotecas pequenas de componentes.",
+      "Treinar o olhar analisando interfaces excelentes quadro a quadro."
+    ],
+    "seniorPath": [
+      "Liderar qualidade de produto (craft), arquitetura de design systems e tooling visual.",
+      "Atuar com criatividade computacional (Canvas, SVG, WebGL) e acessibilidade avançada."
+    ],
+    "relatedSlugs": ["frontend-engineer", "product-ux-designer", "game-graphics-dev"]
+  },
+  "technical-pm": {
+    "title": "Product Manager Técnico",
+    "tagline": "Priorização estratégica conectando necessidades reais, tecnologia e negócio.",
+    "summary": "Define o 'o quê' e o 'porquê' do produto: descobre problemas de alto valor, prioriza o roadmap com base em dados e viabilidade técnica e alinha times multidisciplinares.",
+    "dailyWork": [
+      "Conversar com usuários, suporte e áreas internas para mapear dores prioritárias.",
+      "Escrever especificações claras com metas, escopo e critérios de sucesso.",
+      "Equilibrar dívida técnica, oportunidades comerciais e capacidade da equipe.",
+      "Acompanhar métricas de adoção, retenção e impacto após cada entrega."
+    ],
+    "energizers": [
+      "Enxergar o impacto direto das escolhas de produto no negócio e nos usuários.",
+      "Conectar mundos diferentes — engenharia, design, dados e comercial.",
+      "Resolver ambiguidade definindo foco claro."
+    ],
+    "frictionPoints": [
+      "Responsabilidade por resultados sem gerir diretamente as pessoas do time.",
+      "Agenda cheia de reuniões exigindo disciplina para proteger pensamento estratégico."
+    ],
+    "beginnerPath": [
+      "Aprender descoberta de produto, métricas básicas, SQL e fundamentos técnicos.",
+      "Praticar priorização e escrita objetiva de requisitos.",
+      "Acompanhar todo o ciclo de vida de uma funcionalidade do zero ao pós-lançamento."
+    ],
+    "seniorPath": [
+      "Conduzir estratégia de portfólio, modelos de monetização e posicionamento competitivo.",
+      "Influenciar liderança executiva e desenvolver outros PMs."
+    ],
+    "relatedSlugs": ["engineering-manager", "product-ux-designer", "data-analyst-bi"]
+  },
+  "engineering-manager": {
+    "title": "Engineering Manager / Liderança de Engenharia",
+    "tagline": "Crescimento de pessoas, saúde do time e entregas previsíveis em escala.",
+    "summary": "Lidera equipes de engenharia cuidando do desenvolvimento individual das pessoas, clareza de processos, colaboração saudável, contratação e alinhamento de entregas com a estratégia.",
+    "dailyWork": [
+      "Conduzir reuniões 1:1, feedbacks contínuos e planos de desenvolvimento.",
+      "Estruturar fluxos de trabalho sustentáveis e remover impedimentos do time.",
+      "Participar de contratações, orçamento e planejamento trimestral com produto.",
+      "Mediar decisões técnicas e organizacionais em busca de consenso ágil."
+    ],
+    "energizers": [
+      "Ver colegas crescendo, ganhando confiança e assumindo novos desafios.",
+      "Transformar times sobrecarregados em grupos autônomos e de alto desempenho.",
+      "Multiplicar impacto além do que seria possível entregar individualmente."
+    ],
+    "frictionPoints": [
+      "Redução drástica do tempo disponível para programar no dia a dia.",
+      "Lidar com conversas difíceis, desligamentos e pressões organizacionais."
+    ],
+    "beginnerPath": [
+      "Consolidar experiência técnica e praticar liderança por influência e mentoria.",
+      "Aprender comunicação empática, gestão de conflitos e priorização.",
+      "Assumir papel de tech lead antes de migrar para gestão formal de pessoas."
+    ],
+    "seniorPath": [
+      "Desenvolver líderes de líderes, design organizacional e estratégia de engenharia.",
+      "Equilibrar cultura de excelência técnica com metas globais do negócio."
+    ],
+    "relatedSlugs": ["technical-pm", "solutions-architect", "software-architect"]
+  },
+  "solutions-architect": {
+    "title": "Arquiteto(a) de Soluções / Pré-Vendas Técnicas",
+    "tagline": "Consultoria técnica aplicada para resolver cenários reais de clientes.",
+    "summary": "Atua entre tecnologia e mercado ajudando clientes corporativos a entender, desenhar e integrar plataformas técnicas em seus ambientes, conduzindo provas de conceito e apresentações.",
+    "dailyWork": [
+      "Mapear requisitos técnicos, restrições de segurança e legados de clientes.",
+      "Desenhar arquiteturas de referência e demonstrações práticas (PoCs).",
+      "Responder perguntas técnicas complexas para times de engenharia e executivos.",
+      "Levar feedback estruturado do campo de volta ao time de produto."
+    ],
+    "energizers": [
+      "Variedade de cenários reais e contato direto com pessoas diferentes toda semana.",
+      "Traduzir complexidade técnica em clareza e confiança.",
+      "Resolver o quebra-cabeça de encaixar soluções em ambientes reais."
+    ],
+    "frictionPoints": [
+      "Metas comerciais e prazos curtos de resposta a propostas.",
+      "Menor profundidade contínua na construção de um único sistema longo."
+    ],
+    "beginnerPath": [
+      "Construir base ampla em cloud, APIs, segurança e integrações corporativas.",
+      "Praticar apresentações claras, escuta ativa e desenho de diagramas.",
+      "Aprender a conectar requisitos técnicos a impacto de negócio."
+    ],
+    "seniorPath": [
+      "Liderar contas estratégicas, workshops executivos e arquiteturas multi-produto.",
+      "Influenciar diretamente o roadmap técnico a partir de demandas recorrentes."
+    ],
+    "relatedSlugs": ["software-architect", "devrel-tech-writer", "technical-pm"]
+  },
+  "devrel-tech-writer": {
+    "title": "Developer Advocate (DevRel) & Technical Writer",
+    "tagline": "Educação técnica, documentação excelente e ponte viva com comunidades.",
+    "summary": "Torna tecnologias, APIs e ferramentas compreensíveis e agradáveis de adotar por meio de documentação clara, tutoriais práticos, palestras, código de exemplo e escuta da comunidade.",
+    "dailyWork": [
+      "Escrever guias, referências técnicas e exemplos de código bem testados.",
+      "Gravar conteúdos, ministrar workshops ou palestrar em eventos técnicos.",
+      "Testar a experiência de quem usa a ferramenta pela primeira vez (DX).",
+      "Consolidar dores e pedidos da comunidade para os times internos."
+    ],
+    "energizers": [
+      "Aquele momento em que alguém entende um tema difícil graças à sua explicação.",
+      "Alternar construção técnica, escrita clara e conexão humana.",
+      "Impacto visível em centenas ou milhares de desenvolvedores."
+    ],
+    "frictionPoints": [
+      "Dificuldade ocasional em medir o retorno direto de ações de comunidade.",
+      "Agenda de eventos ou produção constante de conteúdo exigindo ritmo sustentável."
+    ],
+    "beginnerPath": [
+      "Escrever artigos, notas de estudo ou documentação melhorada para projetos reais.",
+      "Aprender princípios de escrita técnica clara e exemplos reproduzíveis.",
+      "Participar ativamente de comunidades ou projetos open-source."
+    ],
+    "seniorPath": [
+      "Estruturar estratégia de Developer Experience, docs-as-code e programas de comunidade.",
+      "Atuar como referência técnica de confiança ligando mercado e produto."
+    ],
+    "relatedSlugs": ["solutions-architect", "technical-pm", "frontend-engineer"]
+  },
+  "indie-tech-founder": {
+    "title": "Fundador(a) Técnico(a) / Indie Hacker",
+    "tagline": "Criação autoral do zero: código, produto, distribuição e negócio próprio.",
+    "summary": "Constrói e valida produtos digitais independentes ou startups em estágio inicial, assumindo simultaneamente engenharia, design pragmático, suporte, vendas e estratégia.",
+    "dailyWork": [
+      "Identificar nichos com dores reais e construir rapidamente um MVP enxuto.",
+      "Colocar o produto no ar, cobrar os primeiros clientes e iterar com feedback.",
+      "Alternar entre código, design, marketing, suporte e operação financeira.",
+      "Tomar decisões rápidas assumindo incerteza e responsabilidade total."
+    ],
+    "energizers": [
+      "Liberdade criativa e autonomia máxima sobre o que e como construir.",
+      "Adrenalina de ver pessoas reais pagando por algo que você criou.",
+      "Aprendizado acelerado em todas as facetas de produto e negócio."
+    ],
+    "frictionPoints": [
+      "Incerteza financeira e risco elevado, especialmente no início.",
+      "Sobrecarga por acumular múltiplos chapéus ao mesmo tempo."
+    ],
+    "beginnerPath": [
+      "Desenvolver capacidade de lançar apps web ou mobile completos com rapidez.",
+      "Estudar validação enxuta, precificação básica e canais de distribuição.",
+      "Lançar pequenos experimentos reais para aprender a conversar com usuários."
+    ],
+    "seniorPath": [
+      "Escalar operações sustentáveis, delegar papéis-chave e dominar aquisição recorrente.",
+      "Equilibrar foco de longo prazo, caixa e qualidade técnica pragmática."
+    ],
+    "relatedSlugs": ["fullstack-product-engineer", "technical-pm", "design-engineer"]
+  }
+}

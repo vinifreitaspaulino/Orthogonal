@@ -1,0 +1,55 @@
+/* Clean Print / PDF Export Styles */
+
+@media print {
+  * {
+    background: #ffffff !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  .site-header,
+  .site-footer,
+  .action-bar,
+  .export-popover,
+  .toast-root,
+  .modal-backdrop,
+  .skip-link,
+  .btn,
+  .dim-desc-toggle {
+    display: none !important;
+  }
+
+  .app-main {
+    padding-top: 0 !important;
+  }
+
+  .container {
+    max-width: 100% !important;
+    border: none !important;
+  }
+
+  .section-band,
+  .career-rank-card,
+  .dim-row {
+    border: 1px solid #cccccc !important;
+    break-inside: avoid;
+  }
+
+  .bar-unipolar-fill,
+  .bar-bipolar-fill,
+  .career-rank-bar-fill {
+    background: #222222 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .compass-svg text {
+    fill: #000000 !important;
+  }
+
+  .compass-svg line,
+  .compass-svg rect {
+    stroke: #666666 !important;
+  }
+}

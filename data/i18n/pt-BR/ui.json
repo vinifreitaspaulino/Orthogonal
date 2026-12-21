@@ -1,0 +1,281 @@
+{
+  "meta": {
+    "homeTitle": "Orthogonal — Descubra seu perfil em tecnologia",
+    "quizTitle": "Questionário — Orthogonal",
+    "resultTitle": "Seu perfil — Orthogonal",
+    "compareTitle": "Comparar perfis — Orthogonal",
+    "catalogTitle": "Catálogo — Orthogonal",
+    "historyTitle": "Histórico — Orthogonal",
+    "methodologyTitle": "Metodologia — Orthogonal"
+  },
+  "nav": {
+    "quiz": "Teste",
+    "catalog": "Catálogo",
+    "history": "Histórico",
+    "compare": "Comparar",
+    "methodology": "Metodologia",
+    "menu": "Menu"
+  },
+  "footer": {
+    "tagline": "Orthogonal — Mapeamento gratuito, anônimo e 100% local para carreiras em tecnologia.",
+    "privacy": "Sem cadastro, sem cookies e sem envio de dados.",
+    "methodology": "Metodologia",
+    "catalog": "Catálogo",
+    "history": "Histórico"
+  },
+  "actions": {
+    "backHome": "Voltar ao início",
+    "startQuick": "Iniciar rápido",
+    "startFull": "Iniciar completo",
+    "resume": "Retomar sessão",
+    "startNew": "Iniciar novo",
+    "previous": "Anterior",
+    "next": "Próxima",
+    "finish": "Ver meu perfil",
+    "aboutQuestion": "Sobre esta pergunta",
+    "close": "Fechar",
+    "exportPng": "Exportar card PNG",
+    "downloadPng": "Baixar PNG",
+    "copyLink": "Copiar link do perfil",
+    "compareWith": "Comparar com alguém",
+    "retake": "Refazer teste",
+    "printPdf": "Imprimir / PDF",
+    "viewDetails": "Ver ficha completa",
+    "backToCatalog": "Voltar ao catálogo",
+    "clearFilter": "Limpar filtros",
+    "clearHistory": "Limpar todo o histórico",
+    "confirm": "Confirmar",
+    "cancel": "Cancelar",
+    "delete": "Excluir",
+    "rename": "Renomear",
+    "save": "Salvar",
+    "open": "Abrir",
+    "compareSelected": "Comparar selecionados",
+    "compareNow": "Comparar perfis",
+    "copyCompareLink": "Copiar link da comparação"
+  },
+  "home": {
+    "badge": "SPEC // V1.0 · MODELO VETORIAL 12D",
+    "title": "Descubra seu vetor em tecnologia sem forçar áreas a somarem 100%.",
+    "headlines": [
+      { "prefix": "Descubra seu vetor em tecnologia sem forçar áreas a ", "highlight": "somarem 100%", "suffix": "." },
+      { "prefix": "Nem toda carreira cabe em uma única caixa. Encontre a sua ", "highlight": "direção", "suffix": "." },
+      { "prefix": "Mapeie o que desperta sua curiosidade — sem precisar ", "highlight": "escolher um lado", "suffix": "." },
+      { "prefix": "Um retrato honesto dos seus interesses e do seu ", "highlight": "jeito de trabalhar", "suffix": "." },
+      { "prefix": "Entre código, dados, design e pessoas: veja onde você ", "highlight": "ganha energia", "suffix": "." },
+      { "prefix": "Tecnologia tem dezenas de caminhos. Trace o seu com mais ", "highlight": "clareza", "suffix": "." },
+      { "prefix": "Não é sobre o que você já sabe fazer, mas sobre o que você quer ", "highlight": "construir", "suffix": "." },
+      { "prefix": "Compare áreas, reconheça padrões e explore novas ", "highlight": "possibilidades", "suffix": "." }
+    ],
+    "subtitle": "Explore seus interesses e seu estilo de trabalho em tecnologia de forma independente, sem forçar áreas a somarem 100%.",
+    "resumeFound": "Sessão em andamento detectada ({{answered}}/{{total}} · {{mode}}).",
+    "modeQuickBadge": "RECOMENDADO",
+    "modeQuickMeta": "36 perguntas · ~5 min",
+    "modeQuickTitle": "Modo Rápido",
+    "modeQuickDesc": "3 afirmações por dimensão com exemplos práticos pareados. Ideal para um primeiro mapa preciso.",
+    "modeFullBadge": "APROFUNDADO",
+    "modeFullMeta": "60 perguntas · ~9 min",
+    "modeFullTitle": "Modo Completo",
+    "modeFullDesc": "5 afirmações por dimensão para maior estabilidade estatística e desempate fino entre carreiras vizinhas.",
+    "noteAnon": "100% anônimo e local",
+    "noteNoSkill": "Mede interesse e estilo, não conhecimento prévio",
+    "noteFree": "Sem cadastro ou rastreadores",
+    "diagramLabel": "PROJ // BÚSSOLA ORTOGONAL 2D",
+    "statDims": "Dimensões independentes",
+    "statCareers": "Especialidades mapeadas",
+    "statArchetypes": "Arquétipos vetoriais",
+    "statFigures": "Figuras da computação",
+    "pillarsBadge": "01 // ARQUITETURA DO INSTRUMENTO",
+    "pillarsTitle": "Por que dimensões ortogonais importam",
+    "pillar1Badge": "A e B",
+    "pillar1Title": "Interesses independentes",
+    "pillar1Desc": "Você pode gostar muito de Sistemas e de Interface ao mesmo tempo. Cada área é medida de 0 a 100 isoladamente.",
+    "pillar2Badge": "LIKERT + CONTEXTO",
+    "pillar2Title": "Exemplos do dia a dia",
+    "pillar2Desc": "Cada pergunta traz uma explicação simples com exemplos reais para ajudar você a responder com segurança.",
+    "pillar3Badge": "COS θ + D_EUC",
+    "pillar3Title": "Afinidade transparente",
+    "pillar3Desc": "Comparamos seu perfil com 25 carreiras, destacando o que combina com você e onde pode haver atrito.",
+    "pillar4Badge": "PRIVACY BY DESIGN",
+    "pillar4Title": "Privado por padrão",
+    "pillar4Desc": "Tudo roda no seu navegador. Você pode salvar no histórico local, compartilhar por link ou baixar um card PNG."
+  },
+  "quiz": {
+    "questionCounter": "QUESTÃO {{current}} / {{total}}",
+    "blockInterest": "BLOCO 01 // INTERESSES",
+    "blockStyle": "BLOCO 02 // ESTILO & ÂNCORA",
+    "modeQuick": "MODO RÁPIDO",
+    "modeFull": "MODO COMPLETO",
+    "scale": [
+      {
+        "value": -2,
+        "key": "1",
+        "label": "Discordo totalmente"
+      },
+      {
+        "value": -1,
+        "key": "2",
+        "label": "Discordo"
+      },
+      {
+        "value": 0,
+        "key": "3",
+        "label": "Neutro / Depende"
+      },
+      {
+        "value": 1,
+        "key": "4",
+        "label": "Concordo"
+      },
+      {
+        "value": 2,
+        "key": "5",
+        "label": "Concordo totalmente"
+      }
+    ],
+    "shortcutsHint": "ATALHOS: [1–5] RESPONDER · [←/→] NAVEGAR · [?] SOBRE ESTA PERGUNTA · [ESC] FECHAR MODAL",
+    "modal": {
+      "badge": "CONTEXTO // {{code}}",
+      "title": "Sobre esta pergunta",
+      "agreeTitle": "Se você concorda",
+      "disagreeTitle": "Se você discorda",
+      "exampleLabel": "Exemplo:",
+      "rememberTitle": "Vale lembrar",
+      "closeBtn": "Voltar à pergunta"
+    }
+  },
+  "result": {
+    "badge": "PERF // RESULTADO 12D",
+    "modeQuick": "MODO RÁPIDO (36)",
+    "modeFull": "MODO COMPLETO (60)",
+    "modeShared": "PERFIL COMPARTILHADO",
+    "lowDiffTitle": "Perfil indiferenciado detectado",
+    "lowDiffBody": "A maioria das suas respostas ficou próxima do neutro. O ranking abaixo é exibido com menor confiança — considere refazer o teste usando o botão \"Sobre esta pergunta\" para decidir com mais clareza.",
+    "archetypeBadge": "ARQUÉTIPO PRINCIPAL · COS θ {{cos}}",
+    "figureBadge": "FIGURA MAIS PRÓXIMA · {{era}}",
+    "figureDisclaimer": "Perfil ilustrativo baseado em obra pública documentada.",
+    "compassTitle": "Bússola de perfis",
+    "compassCoord": "COORD: [{{x}}, {{y}}]",
+    "traitsBadge": "01 // DESVIO DISTINTIVO",
+    "traitsTitle": "O que mais destaca seu perfil",
+    "traitsSub": "Maiores desvios em relação à média das 25 especialidades mapeadas.",
+    "dimsInterestBadge": "02 // BLOCO A — VETORES INDEPENDENTES (0 A 100)",
+    "dimsInterestTitle": "Interesses",
+    "dimsInterestNote": "Cada barra é independente e não precisa somar 100% com as outras.",
+    "dimsStyleBadge": "03 // BLOCO B — EIXOS ORTOGONAIS (-100 A +100)",
+    "dimsStyleTitle": "Estilo de trabalho",
+    "dimsStyleNote": "Eixos bipolares que representam trade-offs reais do dia a dia.",
+    "careersBadge": "04 // COMPATIBILIDADE VETORIAL",
+    "careersTitle": "Carreiras mais compatíveis",
+    "careersDisclaimer": "Aviso metodológico: este ranking mede afinidade de interesse e estilo, não habilidade técnica ou senioridade atual.",
+    "alignLabel": "Maiores alinhamentos",
+    "frictionLabel": "Possível ponto de atrito",
+    "exportLabel": "Nome ou @handle opcional no card (máx. 30 caracteres)",
+    "exportPlaceholder": "Deixe em branco para exibir só o arquétipo",
+    "tierLabels": {
+      "low": "BAIXO",
+      "moderate": "MODERADO",
+      "high": "ALTO",
+      "core": "NÚCLEO"
+    },
+    "invalidTitle": "Link de perfil inválido ou corrompido",
+    "invalidBody": "Não foi possível decodificar as 12 dimensões a partir desta URL. Verifique se o link foi copiado inteiro ou inicie um novo teste."
+  },
+  "compass": {
+    "north": "IDEIAS & EXPLORAÇÃO",
+    "south": "DADOS & ESTRUTURA",
+    "west": "COISAS & SISTEMAS",
+    "east": "PESSOAS & NEGÓCIO",
+    "userLabel": "Você",
+    "profileALabel": "Perfil A",
+    "profileBLabel": "Perfil B",
+    "quadrants": {
+      "people_ideas": "Pessoas e Ideias",
+      "things_ideas": "Coisas e Ideias",
+      "things_data": "Coisas e Dados",
+      "people_data": "Pessoas e Dados",
+      "center": "Perfil equilibrado"
+    }
+  },
+  "catalog": {
+    "badge": "CAT // BASE CONSOLIDADA",
+    "title": "Catálogo Explorável",
+    "subtitle": "Explore as 25 especialidades, 8 arquétipos e 12 pioneiros da computação.",
+    "tabCareers": "Carreiras (25)",
+    "tabArchetypes": "Arquétipos (8)",
+    "tabFigures": "Pioneiros (12)",
+    "searchPlaceholder": "Buscar carreira, arquétipo ou pessoa...",
+    "emptyTitle": "Nenhum item encontrado",
+    "emptyBody": "Tente outro termo de busca ou limpe o filtro ativo.",
+    "categories": {
+      "all": "Todas",
+      "software_systems": "Sistemas & Software",
+      "interface_product": "Interface & Produto",
+      "data_ai": "Dados & IA",
+      "infra_resilience": "Infra & Hardware",
+      "security_quality": "Segurança & Qualidade",
+      "people_strategy": "Pessoas & Estratégia"
+    },
+    "detail": {
+      "dailyWork": "No dia a dia",
+      "energizers": "O que costuma energizar",
+      "frictionPoints": "Possíveis fontes de atrito",
+      "beginnerPath": "Trilha inicial recomendada",
+      "seniorPath": "Aprofundamento / Sênior",
+      "related": "Especialidades relacionadas",
+      "expectedVector": "Perfil vetorial esperado",
+      "keyTraits": "Traços marcantes",
+      "signatureStrengths": "Pontos fortes típicos",
+      "watchOuts": "Cuidados comuns",
+      "relatedCareers": "Carreiras associadas",
+      "contribution": "Por que está neste mapa",
+      "figureNote": "Aviso: o posicionamento vetorial de figuras reais é ilustrativo e baseado em obra pública documentada."
+    }
+  },
+  "compare": {
+    "badge": "CMP // SOBREPOSIÇÃO 12D",
+    "title": "Comparar perfis",
+    "subtitle": "Cole dois links de resultado para ver o que vocês têm em comum e onde divergem.",
+    "profileALabel": "Perfil A (Azul)",
+    "profileBLabel": "Perfil B (Âmbar)",
+    "namePlaceholder": "Rótulo opcional (ex.: Ana)",
+    "tokenPlaceholder": "Cole o link #/result?v=... ou código de 18 chars",
+    "invalidHint": "Cole a URL completa de um resultado do Orthogonal ou o código ?v=... válido.",
+    "similarityLabel": "SIMILARIDADE VETORIAL",
+    "overlapTitle": "Maiores pontos em comum",
+    "divergenceTitle": "Maiores divergências",
+    "compassTitle": "Sobreposição na Bússola 2D",
+    "barsTitle": "Comparativo nas 12 Dimensões"
+  },
+  "history": {
+    "badge": "HIST // ARMAZENAMENTO LOCAL",
+    "title": "Histórico",
+    "subtitle": "Suas avaliações salvas apenas neste navegador. Selecione duas para comparar.",
+    "emptyTitle": "Nenhum teste salvo ainda",
+    "emptyBody": "Quando você concluir o Modo Rápido ou o Modo Completo, o resultado ficará registrado aqui automaticamente para consulta e comparação.",
+    "defaultLabel": "Avaliação {{date}}",
+    "confirmClearTitle": "Apagar todo o histórico local?",
+    "confirmClearBody": "Esta ação remove permanentemente todas as avaliações salvas neste dispositivo e não pode ser desfeita.",
+    "selectedHint": "{{count}} selecionado(s) para comparar (selecione 2)."
+  },
+  "methodology": {
+    "badge": "DOC // TRANSPARÊNCIA CIENTÍFICA",
+    "title": "Metodologia",
+    "subtitle": "As bases científicas e as fórmulas por trás do Orthogonal."
+  },
+  "errors": {
+    "notFoundTitle": "Rota não encontrada",
+    "notFoundBody": "O endereço solicitado não existe nesta versão do Orthogonal."
+  },
+  "toasts": {
+    "linkCopied": "Link copiado! Contém apenas as 12 pontuações numéricas (sem dados pessoais).",
+    "compareLinkCopied": "Link de comparação copiado!",
+    "copyFailed": "Não foi possível copiar automaticamente. Copie pela barra de endereço.",
+    "pngExported": "Card PNG gerado e baixado com sucesso.",
+    "pngFailed": "Não foi possível gerar o PNG neste navegador.",
+    "storageUnavailable": "Armazenamento local indisponível. Os dados ficarão apenas nesta sessão.",
+    "historyRenamed": "Rótulo atualizado.",
+    "historyDeleted": "Registro removido.",
+    "historyCleared": "Histórico local limpo."
+  }
+}
